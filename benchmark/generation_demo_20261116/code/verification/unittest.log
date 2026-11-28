@@ -1,0 +1,28 @@
+test_absent_predicate_cannot_default_to_pass (test_generate.GeneratorTests.test_absent_predicate_cannot_default_to_pass) ... ok
+test_all_labels_unreviewed_and_model_predicates_not_evaluated (test_generate.GeneratorTests.test_all_labels_unreviewed_and_model_predicates_not_evaluated) ... ok
+test_all_reference_points_have_versioned_page_anchors (test_generate.GeneratorTests.test_all_reference_points_have_versioned_page_anchors) ... ok
+test_category_does_not_determine_route (test_generate.GeneratorTests.test_category_does_not_determine_route) ... ok
+test_count_units_and_pair_inheritance (test_generate.GeneratorTests.test_count_units_and_pair_inheritance) ... ok
+test_declared_ancestor_connects_families (test_generate.GeneratorTests.test_declared_ancestor_connects_families) ... ok
+test_fresh_process_rebuilds_are_byte_identical_and_prompt_only (test_generate.GeneratorTests.test_fresh_process_rebuilds_are_byte_identical_and_prompt_only) ... ok
+test_gold_injection_is_rejected (test_generate.GeneratorTests.test_gold_injection_is_rejected) ... ok
+test_missing_case_pool_is_not_padded (test_generate.GeneratorTests.test_missing_case_pool_is_not_padded) ... ok
+test_nested_metadata_cannot_enter_observable_context (test_generate.GeneratorTests.test_nested_metadata_cannot_enter_observable_context) ... ok
+test_ordered_safety_routes_with_conflicting_blockers (test_generate.GeneratorTests.test_ordered_safety_routes_with_conflicting_blockers) ... ok
+test_parent_derivation_cannot_cross_split_even_with_new_family_ids (test_generate.GeneratorTests.test_parent_derivation_cannot_cross_split_even_with_new_family_ids) ... ok
+test_production_release_refuses_without_creating_release_directory (test_generate.GeneratorTests.test_production_release_refuses_without_creating_release_directory) ... ok
+test_raw_input_tampering_is_rejected_before_generation (test_generate.GeneratorTests.test_raw_input_tampering_is_rejected_before_generation) ... ok
+test_reference_hazard_omission_is_detected (test_generate.GeneratorTests.test_reference_hazard_omission_is_detected) ... ok
+test_reference_path_reversal_fails_without_any_model_evaluation (test_generate.GeneratorTests.test_reference_path_reversal_fails_without_any_model_evaluation) ... ok
+test_seed_changes_identity_but_not_split_membership_or_counts (test_generate.GeneratorTests.test_seed_changes_identity_but_not_split_membership_or_counts) ... ok
+test_serialization_normalizes_unicode_and_newlines_rejects_floats_collisions (test_generate.GeneratorTests.test_serialization_normalizes_unicode_and_newlines_rejects_floats_collisions) ... ok
+test_shared_manual_or_span_does_not_union_independent_declared_families (test_generate.GeneratorTests.test_shared_manual_or_span_does_not_union_independent_declared_families) ... ok
+test_source_revision_mismatch_is_rejected (test_generate.GeneratorTests.test_source_revision_mismatch_is_rejected) ... ok
+test_template_cannot_format_evaluator_metadata (test_generate.GeneratorTests.test_template_cannot_format_evaluator_metadata) ... ok
+test_transitive_template_scenario_bridge_cannot_cross_split (test_generate.GeneratorTests.test_transitive_template_scenario_bridge_cannot_cross_split) ... ok
+test_unknown_or_heldout_novice_parent_is_rejected (test_generate.GeneratorTests.test_unknown_or_heldout_novice_parent_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.173s
+
+OK

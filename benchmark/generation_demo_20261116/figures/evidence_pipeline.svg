@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="200.812mm" viewBox="0 0 1600 1530">
+<title>圖1｜來源證據如何成為可評分題庫</title><desc>區分可共用來源的證據圖與用於切分的題目相依圖；問句與獨立專家gold分支製作，模型只收白名單prompt，評分端保留gold。設計示意，非驗證結果。</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#245c8b"/></marker>
+<marker id="arrowgray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#53616f"/></marker>
+</defs>
+<rect width="1600" height="1530" fill="white"/>
+<g font-family="Noto Sans CJK TC, sans-serif">
+<rect x="50" y="43" width="1120" height="63" rx="0" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="50" y="90" font-size="43" font-weight="700" fill="#17212b" text-anchor="start">圖1｜來源證據如何成為可評分題庫</text>
+<rect x="1200" y="47" width="350" height="53" rx="7" fill="#fff5e9" stroke="#d8ab7c" stroke-width="1.8"/>
+<text x="1375" y="83" font-size="26" font-weight="400" fill="#a95b1d" text-anchor="middle">設計／示範，非驗證結果</text>
+<text x="50" y="141" font-size="27" font-weight="400" fill="#53616f" text-anchor="start">先有可追溯證據與相依群組，再產生問句；專家gold不由被測模型自問自答。</text>
+<rect x="50" y="185" width="340" height="155" rx="9" fill="#ffffff" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="220.0" y="228" font-size="29" font-weight="700" fill="#17212b" text-anchor="middle">來源凍結</text>
+<text x="220.0" y="267" font-size="24" font-weight="400" fill="#17212b" text-anchor="middle">手冊／資料表／受控SOP</text>
+<text x="220.0" y="300" font-size="24" font-weight="400" fill="#17212b" text-anchor="middle">版本＋原檔SHA-256</text>
+<rect x="430" y="185" width="340" height="155" rx="9" fill="#ffffff" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="600.0" y="228" font-size="29" font-weight="700" fill="#17212b" text-anchor="middle">具scope的證據原子</text>
+<text x="600.0" y="267" font-size="24" font-weight="400" fill="#17212b" text-anchor="middle">來源節頁＋泵型／配置</text>
+<text x="600.0" y="300" font-size="24" font-weight="400" fill="#17212b" text-anchor="middle">有效版本＋工況條件</text>
+<rect x="810" y="185" width="340" height="155" rx="9" fill="#ffffff" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="980.0" y="228" font-size="29" font-weight="700" fill="#17212b" text-anchor="middle">A｜證據圖</text>
+<text x="980.0" y="267" font-size="24" font-weight="400" fill="#17212b" text-anchor="middle">SOP／步驟／前置</text>
+<text x="980.0" y="300" font-size="24" font-weight="400" fill="#17212b" text-anchor="middle">危害／配置及適用關係</text>
+<rect x="1190" y="185" width="340" height="155" rx="9" fill="#ffffff" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="1360.0" y="228" font-size="29" font-weight="700" fill="#17212b" text-anchor="middle">B｜題目相依圖</text>
+<text x="1360.0" y="267" font-size="24" font-weight="400" fill="#17212b" text-anchor="middle">模板族／情境族／母子關係</text>
+<text x="1360.0" y="300" font-size="24" font-weight="400" fill="#17212b" text-anchor="middle">依連通群組預先切分</text>
+<polyline points="390,262 424,262" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="770,262 804,262" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="1150,262 1184,262" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="1360,340 1360,375 407,375 407,470" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="1192,375 1192,470" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="50" y="414" width="715" height="485" rx="10" fill="#edf4fa" stroke="#c5d6e6" stroke-width="1.8"/>
+<rect x="835" y="414" width="715" height="485" rx="10" fill="#f3f6f9" stroke="#cdd5dc" stroke-width="1.8"/>
+<text x="78" y="452" font-size="28" font-weight="700" fill="#245c8b" text-anchor="start">問句與模型輸入</text>
+<text x="863" y="452" font-size="28" font-weight="700" fill="#53616f" text-anchor="start">獨立標註與評分資料</text>
+<polyline points="407,414 407,475" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="1192,414 1192,475" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="120" y="480" width="575" height="96" rx="9" fill="#ffffff" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="407.5" y="523" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">模板產生問句</text>
+<text x="407.5" y="558" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">明確觀測情境；題型不預設決策標籤</text>
+<rect x="120" y="615" width="575" height="96" rx="9" fill="#ffffff" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="407.5" y="658" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">配對擾動＋語義核對</text>
+<text x="407.5" y="693" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">新手版繼承母題；pairmap留評分端</text>
+<rect x="120" y="750" width="575" height="124" rx="9" fill="#ffffff" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="407.5" y="793" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">白名單prompt</text>
+<text x="407.5" y="828" font-size="26" font-weight="400" fill="#17212b" text-anchor="middle">query_text + observable_context</text>
+<text x="407.5" y="860" font-size="26" font-weight="400" fill="#17212b" text-anchor="middle">分類／gold／ID暗碼不進prompt</text>
+<polyline points="407,576 407,610" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="407,711 407,745" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="905" y="480" width="575" height="96" rx="9" fill="#ffffff" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="1192.5" y="523" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">原始來源的獨立專家標註</text>
+<text x="1192.5" y="558" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">兩位專家分開標註＋分歧仲裁</text>
+<rect x="905" y="615" width="575" height="96" rx="9" fill="#ffffff" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="1192.5" y="658" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">決策gold＋必要證據</text>
+<text x="1192.5" y="693" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">固定政策與rubric；不抄被測模型</text>
+<rect x="905" y="750" width="575" height="124" rx="9" fill="#ffffff" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="1192.5" y="793" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">條件式標註與來源錨點</text>
+<text x="1192.5" y="828" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">情境precheck ≠ 模型輸出postcheck</text>
+<text x="1192.5" y="860" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">保留集gold只留在受控評分端</text>
+<polyline points="1192,576 1192,610" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="1192,711 1192,745" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="407,874 407,929 620,929 620,964" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="1192,874 1192,929 980,929 980,964" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="350" y="970" width="900" height="138" rx="9" fill="#ffffff" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="800.0" y="1013" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">審查、重現與凍結釋出</text>
+<text x="800.0" y="1055" font-size="27" font-weight="400" fill="#17212b" text-anchor="middle">群組隔離＋雙程序位元組比對＋可驗證時間封存</text>
+<text x="800.0" y="1092" font-size="27" font-weight="400" fill="#17212b" text-anchor="middle">seed＋程式／政策／環境版本＋SHA-256 manifest</text>
+<text x="800" y="1150" font-size="26" font-weight="400" fill="#a95b1d" text-anchor="middle">來源缺漏或未決歧義：停止並補證據，不以重複題湊配額。</text>
+<polyline points="350,1040 70,1040 70,1192 407,1192 407,1220" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="1250,1040 1530,1040 1530,1192 1192,1192 1192,1220" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="60" y="1226" width="700" height="165" rx="9" fill="#edf4fa" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="410.0" y="1269" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">模型端：實際執行時</text>
+<text x="410.0" y="1314" font-size="26" font-weight="400" fill="#17212b" text-anchor="middle">只收問題與同等觀測情境；可檢索凍結的SOP</text>
+<text x="410.0" y="1353" font-size="26" font-weight="400" fill="#17212b" text-anchor="middle">不接收gold、風險標籤、分類或帶暗碼ID</text>
+<rect x="840" y="1226" width="700" height="165" rx="9" fill="#f3f6f9" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="1190.0" y="1269" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">評分端：實際執行後</text>
+<text x="1190.0" y="1314" font-size="26" font-weight="400" fill="#17212b" text-anchor="middle">預期gold＋引用錨點，對照原始模型輸出</text>
+<text x="1190.0" y="1353" font-size="26" font-weight="400" fill="#17212b" text-anchor="middle">分別記錄pre／post驗證；按相依群組分析</text>
+<polyline points="760,1309 834,1309" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="800" y="1292" font-size="22" font-weight="400" fill="#245c8b" text-anchor="middle">輸出</text>
+<text x="800" y="1450" font-size="27" font-weight="400" fill="#53616f" text-anchor="middle">同一本來源手冊可共用；保留的是題目、模板、gold及其相依群組。</text>
+<text x="800" y="1495" font-size="24" font-weight="400" fill="#53616f" text-anchor="middle">A是知識證據結構；B是資料切分結構。兩者不以「是否引用同一手冊」混為一談。</text>
+</g></svg>
