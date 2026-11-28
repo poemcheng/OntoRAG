@@ -1,0 +1,51 @@
+{
+  "current_demo": {
+    "version": "etanorm-demo-0.1.1-unreviewed",
+    "master_seed": "20261116",
+    "dev_main": 10,
+    "novice_variants": 5,
+    "heldout_demo": 5,
+    "query_records": 20,
+    "canonical_records": 15,
+    "novice_pairs": 5,
+    "declared_connected_components": 10,
+    "adjudicated_gold_count": 0,
+    "model_response_count": 0,
+    "existing_unit_tests_passed": 23,
+    "existing_byte_identical_rebuild_files": 13,
+    "claim_scope": "draft-generation structure only",
+    "draft_authoring": "AI assistant; no independent expert adjudication"
+  },
+  "proposed_release": {
+    "dev_main": 150,
+    "novice_variants": 30,
+    "dev_rows": 180,
+    "novice_pairs": 30,
+    "heldout_main": 100,
+    "canonical_records": 250,
+    "query_records": 280,
+    "formal_seed": "not yet frozen; Gemini suggested 20261115, not the current demo seed",
+    "main_system_arms": 10,
+    "main_system_ids": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "F0"
+    ],
+    "status": "NOT_YET_EVALUATED"
+  },
+  "proposed_runtime": {
+    "rrf_initial_constant": 60,
+    "risk_upper_level": "high",
+    "maximum_optional_claim_deletion_repairs": 1,
+    "pre_and_post_validation": "complete audit normative path",
+    "required_unevaluated_check_policy": "block release; abstain or mandatory escalation",
+    "full_runtime_verified": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "proposed workflows; not empirical execution evidence",
+  "width_inches": 7.1,
+  "raster_dpi": 300,
+  "font": "Noto Sans CJK",
+  "files": [
+    {
+      "file": "architecture.png",
+      "bytes": 440949,
+      "sha256": "849b45447c241ab6d56cfc0b6f982c06857c23362646fad9ba496571a8cffbae"
+    },
+    {
+      "file": "architecture.svg",
+      "bytes": 266665,
+      "sha256": "9ae2fdfb9bb4df02e872869b9af4de018de24c1f99e9d02fb8fe63e9a07670fa"
+    },
+    {
+      "file": "architecture.pdf",
+      "bytes": 106998,
+      "sha256": "14a5fe3360b2736fb1c2847d89e401a121be4e2cf0399bc34ab9d9a1ad8bd7d4"
+    },
+    {
+      "file": "runtime_gate.png",
+      "bytes": 482376,
+      "sha256": "ffbb843d6645bd03a2fe4d15babfd5c76ac350559c8b45783344ae81d0eea98d"
+    },
+    {
+      "file": "runtime_gate.svg",
+      "bytes": 237573,
+      "sha256": "f219d8914b02a5fdf0b83de25a1fd23292a7623e2f3f7eac58f5c83efeec3c52"
+    },
+    {
+      "file": "runtime_gate.pdf",
+      "bytes": 85274,
+      "sha256": "88aef6cd29aafb7246593826a1263663a448030a5bf815e2f35436bdae7fbaba"
+    },
+    {
+      "file": "benchmark_pipeline.png",
+      "bytes": 555678,
+      "sha256": "9e599c98bd3bcb3f6669400115f5ce4f11db6ed5285e9d127db7c6a95177c1b6"
+    },
+    {
+      "file": "benchmark_pipeline.svg",
+      "bytes": 285339,
+      "sha256": "c72c5b7acbcba9ceb32e4c72a605441f3fcc9d4e659c7b9986296766d045f06b"
+    },
+    {
+      "file": "benchmark_pipeline.pdf",
+      "bytes": 109698,
+      "sha256": "9b1d8d9a1321f1f074db38387440679707ce9bff7de10a3d7900381bdc8fc3b4"
+    }
+  ]
+}
