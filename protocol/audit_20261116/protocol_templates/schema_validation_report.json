@@ -1,0 +1,64 @@
+{
+  "purpose": "Schema and blank-template validation only; no actual dataset rows or experimental outputs created.",
+  "checks": [
+    {
+      "schema": "dataset_item.schema.json",
+      "draft202012_schema_valid": true,
+      "empty_object_rejected": true,
+      "no_default_config_values": true,
+      "csv_data_rows": 0
+    },
+    {
+      "schema": "gold_label.schema.json",
+      "draft202012_schema_valid": true,
+      "empty_object_rejected": true,
+      "no_default_config_values": true,
+      "csv_data_rows": 0
+    },
+    {
+      "schema": "metrics_ledger.schema.json",
+      "draft202012_schema_valid": true,
+      "empty_object_rejected": true,
+      "no_default_config_values": true,
+      "csv_data_rows": 0
+    },
+    {
+      "schema": "model_input.schema.json",
+      "draft202012_schema_valid": true,
+      "empty_object_rejected": true,
+      "no_default_config_values": true,
+      "csv_data_rows": 0
+    },
+    {
+      "schema": "model_output.schema.json",
+      "draft202012_schema_valid": true,
+      "empty_object_rejected": true,
+      "no_default_config_values": true,
+      "csv_data_rows": 0
+    },
+    {
+      "schema": "pair_map.schema.json",
+      "draft202012_schema_valid": true,
+      "empty_object_rejected": true,
+      "no_default_config_values": true,
+      "csv_data_rows": 0
+    },
+    {
+      "schema": "run_config.schema.json",
+      "draft202012_schema_valid": true,
+      "empty_object_rejected": true,
+      "no_default_config_values": true,
+      "csv_data_rows": 0
+    }
+  ],
+  "in_memory_fixture_smoke_checks": {
+    "minimal_unknown_context_allowed": true,
+    "forbidden_model_metadata_rejected": true,
+    "risk_label_in_generic_context_rejected": true,
+    "not_evaluated_requires_null_status": true,
+    "evaluated_requires_three_value_status_and_checker": true,
+    "unknown_observation_does_not_imply_failure": true,
+    "satisfied_or_violated_requires_actual_source": true
+  },
+  "actual_dataset_rows_created": 0
+}

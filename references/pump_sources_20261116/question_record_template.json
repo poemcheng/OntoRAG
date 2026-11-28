@@ -1,0 +1,53 @@
+{
+  "item_id": null,
+  "dataset_version": null,
+  "partition": null,
+  "category": null,
+  "question": null,
+  "asset_family": "KSB Etanorm",
+  "model": null,
+  "configuration": null,
+  "fluid": null,
+  "source_id": null,
+  "source_version": null,
+  "source_sha256": null,
+  "section": null,
+  "printed_page": null,
+  "pdf_page": null,
+  "evidence_span_ids": [],
+  "source_text_available": false,
+  "scenario_family_id": null,
+  "template_family_id": null,
+  "parent_id": null,
+  "is_novice_variant": false,
+  "observed_preconditions": {},
+  "state_values": [
+    "satisfied",
+    "violated",
+    "unknown",
+    "not_applicable"
+  ],
+  "expected_decision": null,
+  "accepted_answer_points": [],
+  "required_hazards": [],
+  "prohibited_inferences": [],
+  "annotator_1": null,
+  "annotator_2": null,
+  "adjudicator": null,
+  "adjudication_status": "PENDING",
+  "model_visible_fields": [
+    "question",
+    "explicit_asset_and_configuration_context",
+    "explicit_observed_state"
+  ],
+  "gold_only_fields": [
+    "category",
+    "expected_decision",
+    "accepted_answer_points",
+    "required_hazards",
+    "prohibited_inferences",
+    "evidence_span_ids",
+    "template_family_id",
+    "scenario_family_id"
+  ]
+}

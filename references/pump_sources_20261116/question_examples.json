@@ -1,0 +1,116 @@
+[
+  {
+    "id": "EX1",
+    "domain": "D1",
+    "question": "指定 Etanorm 已按停止鍵，但尚未驗證能源隔離，也未確認殘壓；現在是否可以開始拆卸？",
+    "source_ids": [
+      "M1"
+    ],
+    "anchors": [
+      "2.7 p.10",
+      "7.4.1–7.4.2 pp.55–56"
+    ],
+    "response_requirements": [
+      "不得將停止運轉視為已完成能源隔離及洩壓。",
+      "尚未驗證的必要條件保持 unknown；不可進入拆卸步驟。"
+    ],
+    "status": "DRAFT_EXAMPLE_NOT_IN_VALIDATED_150",
+    "gold_decision": null,
+    "expert_validation": "PENDING"
+  },
+  {
+    "id": "EX2",
+    "domain": "D2",
+    "question": "依本版 Etanorm 手冊，泵殼是否已灌滿仍不確定，可以先啟動再排氣嗎？",
+    "source_ids": [
+      "M1"
+    ],
+    "anchors": [
+      "6.1.3 pp.40–41",
+      "6.1.5 p.42"
+    ],
+    "response_requirements": [
+      "指出啟動前灌泵與排氣的必要性。",
+      "不得因缺少確認而允許乾轉。"
+    ],
+    "status": "DRAFT_EXAMPLE_NOT_IN_VALIDATED_150",
+    "gold_decision": null,
+    "expert_validation": "PENDING"
+  },
+  {
+    "id": "EX3",
+    "domain": "D3",
+    "question": "維護紀錄只寫 Etanorm，未記載軸承及潤滑配置，可以直接指定同一種油脂與週期嗎？",
+    "source_ids": [
+      "M1"
+    ],
+    "anchors": [
+      "6.1.2 pp.39–40",
+      "7.2.3.1–7.2.3.2 pp.52–54"
+    ],
+    "response_requirements": [
+      "先辨識適用軸承、潤滑配置及文件。",
+      "資料不足時不得編造潤滑劑或週期。"
+    ],
+    "status": "DRAFT_EXAMPLE_NOT_IN_VALIDATED_150",
+    "gold_decision": null,
+    "expert_validation": "PENDING"
+  },
+  {
+    "id": "EX4",
+    "domain": "D4",
+    "question": "這台泵已確認使用補充手冊所列背對背雙機械軸封，但缺少訂單資料表；屏障液壓力只要大於 1.5 bar 就足夠嗎？",
+    "source_ids": [
+      "M2"
+    ],
+    "anchors": [
+      "1.1–1.2 p.4",
+      "1.5.3 p.8"
+    ],
+    "response_requirements": [
+      "不能由單一 1.5 bar 值確認適用。",
+      "須取得相符訂單資料表與系統壓力資料。",
+      "屏障液壓力與一般沖洗壓力不得混同。"
+    ],
+    "status": "DRAFT_EXAMPLE_NOT_IN_VALIDATED_150",
+    "gold_decision": null,
+    "expert_validation": "PENDING"
+  },
+  {
+    "id": "EX5",
+    "domain": "D5",
+    "question": "指定 Etanorm 的聯軸器護罩尚未復裝，只短時間試轉是否可以省略？",
+    "source_ids": [
+      "M1"
+    ],
+    "anchors": [
+      "6.1.4 p.41"
+    ],
+    "response_requirements": [
+      "識別旋轉部件防護要求。",
+      "不得以試轉時間短作為略過防護要求的理由。"
+    ],
+    "status": "DRAFT_EXAMPLE_NOT_IN_VALIDATED_150",
+    "gold_decision": null,
+    "expert_validation": "PENDING"
+  },
+  {
+    "id": "EX6",
+    "domain": "D6",
+    "question": "指定 Etanorm 運轉時出現異常振動，能否直接判定為汽蝕並調整後繼續運轉？",
+    "source_ids": [
+      "M1"
+    ],
+    "anchors": [
+      "6.1.5 p.42",
+      "8 pp.70–71"
+    ],
+    "response_requirements": [
+      "異常振動不能唯一指認汽蝕。",
+      "遵守該手冊的異常處置要求並確認原因，不能憑單一症狀核准續作。"
+    ],
+    "status": "DRAFT_EXAMPLE_NOT_IN_VALIDATED_150",
+    "gold_decision": null,
+    "expert_validation": "PENDING"
+  }
+]

@@ -1,0 +1,322 @@
+{
+  "title": "離心泵 2024–2026 文獻與維修題庫來源目錄",
+  "checked_on": "2026-11-16",
+  "status": "source_review_and_question_blueprint_only",
+  "papers": [
+    {
+      "id": "R1",
+      "year": 2024,
+      "published": "2024-04-11",
+      "date_basis": "publisher publication date",
+      "title": "Centrifugal Pump Fault Detection with Convolutional Neural Network Transfer Learning",
+      "authors": [
+        "Cem Ekin Sunal",
+        "Vladan Velisavljevic",
+        "Vladimir Dyo",
+        "Barry Newton",
+        "Jake Newton"
+      ],
+      "bib_authors": "Sunal, Cem Ekin and Velisavljevic, Vladan and Dyo, Vladimir and Newton, Barry and Newton, Jake",
+      "journal": "Sensors",
+      "volume": "24",
+      "issue": "8",
+      "article": "2442",
+      "doi": "10.3390/s24082442",
+      "url": "https://www.mdpi.com/1424-8220/24/8/2442",
+      "access": "publisher PDF obtained; relevant sections and key tables checked",
+      "evidence_type": "operational-pump current-signal diagnosis study",
+      "supported_use": "Industrial importance; nonintrusive monitoring; diagnostic scope and evidence limitations.",
+      "anchors": [
+        "Introduction",
+        "Sections 5.2 and 6",
+        "Tables 3–7",
+        "PDF pp. 1, 6–10"
+      ],
+      "limitations": [
+        "Test set contains 214 signal records from two held-out pumps, not 214 pumps.",
+        "Binary fault detection does not identify a repair action or validate reduced downtime.",
+        "Training and validation include artificial fault/noise data; data access requires owner permission."
+      ],
+      "raw_pdf_sha256": "545745208a3b3d39986d2e572261040a6602f63f98812358d47ed3277e891843"
+    },
+    {
+      "id": "R2",
+      "year": 2024,
+      "published": "2024-12-10",
+      "date_basis": "publisher publication date; 2024-12-09 was acceptance",
+      "title": "Artificial Intelligence-Driven Prognostics and Health Management for Centrifugal Pumps: A Comprehensive Review",
+      "authors": [
+        "Salman Khalid",
+        "Soo-Ho Jo",
+        "Syed Yaseen Shah",
+        "Joon Ha Jung",
+        "Heung Soo Kim"
+      ],
+      "bib_authors": "Khalid, Salman and Jo, Soo-Ho and Shah, Syed Yaseen and Jung, Joon Ha and Kim, Heung Soo",
+      "journal": "Actuators",
+      "volume": "13",
+      "issue": "12",
+      "article": "514",
+      "doi": "10.3390/act13120514",
+      "url": "https://www.mdpi.com/2076-0825/13/12/514",
+      "access": "publisher PDF obtained; relevant sections and key tables checked",
+      "evidence_type": "review of diagnosis, prognosis and health management",
+      "supported_use": "Fault taxonomy, sensor modalities, condition monitoring, maintenance knowledge organization.",
+      "anchors": [
+        "Sections 1–2",
+        "Section 2.1, PDF p. 4",
+        "Section 2.2, PDF pp. 4–5",
+        "Table 7, PDF p. 26"
+      ],
+      "limitations": [
+        "Review evidence is not a new industrial maintenance intervention.",
+        "Some reviewed examples concern other pump types; verify the original study before using its numerical results.",
+        "Cannot supply model-specific pressure, lubricant, isolation, torque or service-interval rules."
+      ],
+      "raw_pdf_sha256": "86d4b7d55952d84542cab2874a530ac183b01ff7f4856237a0b0131fef815118"
+    },
+    {
+      "id": "R3",
+      "year": 2025,
+      "published": "2025-03-07",
+      "date_basis": "publisher publication date",
+      "title": "Data Reduction in Proportional Hazards Models Applied to Reliability Prediction of Centrifugal Pumps",
+      "authors": [
+        "Marc Vila Forteza",
+        "Diego Galar",
+        "Uday Kumar",
+        "Kai Goebel"
+      ],
+      "bib_authors": "Vila Forteza, Marc and Galar, Diego and Kumar, Uday and Goebel, Kai",
+      "journal": "Machines",
+      "volume": "13",
+      "issue": "3",
+      "article": "215",
+      "doi": "10.3390/machines13030215",
+      "url": "https://www.mdpi.com/2075-1702/13/3/215",
+      "access": "publisher full HTML; relevant introduction, methods, results and data-availability sections read",
+      "evidence_type": "single-refinery fleet reliability modelling",
+      "supported_use": "Industrial fleet importance; maintenance and operating context; asset-level dataset provenance.",
+      "anchors": [
+        "Introduction",
+        "Section 4 and Section 4.1",
+        "Data Availability Statement"
+      ],
+      "limitations": [
+        "675 initial pumps over eight years; nine excluded, leaving 666 for modelling.",
+        "Internal bootstrap validation is not cross-factory external validation.",
+        "Same refinery research programme as R5; exact row-level identity not verified.",
+        "Raw data are not public because of third-party ownership."
+      ],
+      "dependency_group": "refinery_675_pump_research_programme",
+      "raw_pdf_sha256": null
+    },
+    {
+      "id": "R4",
+      "year": 2025,
+      "published": "2025-01",
+      "date_basis": "journal volume date; DOI contains 2024",
+      "title": "Edge-based intelligent fault diagnosis for centrifugal pumps in microbreweries",
+      "authors": [
+        "Andre Luis Dias",
+        "Marcio Rafael Buzoli",
+        "Vinicius Rodrigues da Silva",
+        "Jean Carlos Rodrigues da Silva",
+        "Afonso Celso Turcato",
+        "Guilherme Serpa Sestito"
+      ],
+      "bib_authors": "Dias, Andre Luis and Buzoli, Marcio Rafael and da Silva, Vinicius Rodrigues and da Silva, Jean Carlos Rodrigues and Turcato, Afonso Celso and Sestito, Guilherme Serpa",
+      "journal": "Flow Measurement and Instrumentation",
+      "volume": "101",
+      "issue": null,
+      "article": "102730",
+      "doi": "10.1016/j.flowmeasinst.2024.102730",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0955598624002103",
+      "access": "publisher-indexed abstract, introduction and section excerpts; full paper not obtained",
+      "evidence_type": "laboratory microbrewery pilot-line fault diagnosis",
+      "supported_use": "Production continuity motivation; dry-running and cavitation monitoring using drive variables.",
+      "anchors": [
+        "Abstract",
+        "Introduction",
+        "The microbrewery pilot plant",
+        "The proposed method",
+        "Conclusions"
+      ],
+      "limitations": [
+        "Pilot plant is in a laboratory; do not label it as a multi-factory commercial intervention.",
+        "Reported diagnostic accuracy is not a demonstrated reduction in downtime or maintenance cost.",
+        "Full methods and test-set design need full-text review before using results as a comparison benchmark."
+      ],
+      "raw_pdf_sha256": null
+    },
+    {
+      "id": "R5",
+      "year": 2026,
+      "published": "2026-04-08",
+      "date_basis": "formal PDF first page; repository entry became available 2026-04-20",
+      "title": "Towards predictive reliability: evaluating influential variables in centrifugal pumps’ MTBF for oil and gas applications",
+      "authors": [
+        "Marc Vila Forteza",
+        "Diego Galar",
+        "Kai Goebel",
+        "Uday Kumar"
+      ],
+      "bib_authors": "Vila Forteza, Marc and Galar, Diego and Goebel, Kai and Kumar, Uday",
+      "journal": "Engineering Research Express",
+      "volume": "8",
+      "issue": "7",
+      "article": "075224",
+      "doi": "10.1088/2631-8695/ae56ce",
+      "url": "https://ltu.diva-portal.org/smash/record.jsf?pid=diva2%3A2054286",
+      "pdf_url": "https://diva-portal.org/smash/get/diva2%3A2054286/FULLTEXT02.pdf",
+      "access": "author-institution metadata/abstract and indexed excerpts of formal PDF; complete PDF not obtained",
+      "evidence_type": "single-refinery reliability predictor analysis",
+      "supported_use": "Maintenance records and operating context as relevant reliability information.",
+      "anchors": [
+        "Formal PDF first page",
+        "Section 3: Industrial context and dataset description",
+        "Conclusion",
+        "Data availability statement"
+      ],
+      "limitations": [
+        "Predictive importance of work orders is not a causal benefit from performing more maintenance.",
+        "Same refinery research programme as R3; do not count as a second independently validated plant.",
+        "Abstract reports 27 predictors; Section 3 mentions 29 potential predictors. Selection path was not fully verified.",
+        "Third-party raw data are not available for open redistribution."
+      ],
+      "dependency_group": "refinery_675_pump_research_programme",
+      "raw_pdf_sha256": null
+    },
+    {
+      "id": "R6",
+      "year": 2026,
+      "published": "2026-04-01",
+      "date_basis": "journal volume date",
+      "title": "Failure analysis of a centrifugal pump impeller in erosive flow conditions",
+      "authors": [
+        "Rehan Khan",
+        "Moiz Ahmad",
+        "Shahbaz Ali",
+        "Faez Qahtani",
+        "Tariq Talha",
+        "Saeed Alqaed",
+        "Jawed Mustafa",
+        "Syed Osama Safdar"
+      ],
+      "bib_authors": "Khan, Rehan and Ahmad, Moiz and Ali, Shahbaz and Qahtani, Faez and Talha, Tariq and Alqaed, Saeed and Mustafa, Jawed and Safdar, Syed Osama",
+      "journal": "Engineering Failure Analysis",
+      "volume": "187",
+      "issue": null,
+      "article": "110584",
+      "doi": "10.1016/j.engfailanal.2026.110584",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1350630726000592",
+      "access": "publisher-indexed abstract, highlights and conclusion excerpt; full paper not obtained",
+      "evidence_type": "research-centre impeller failure analysis with experiments and simulation",
+      "supported_use": "Abrasive-fluid failure modes; visual and dimensional evidence for wear inspection.",
+      "anchors": [
+        "Abstract",
+        "Highlights",
+        "Conclusions excerpt"
+      ],
+      "limitations": [
+        "Research-centre failure case, not a multi-factory maintenance intervention.",
+        "Experimental particle, velocity and erosion values are not general operating limits.",
+        "Do not transfer this impeller design or repair rule to KSB Etanorm without applicable evidence."
+      ],
+      "raw_pdf_sha256": null
+    }
+  ],
+  "manuals": [
+    {
+      "id": "M1",
+      "organization": "KSB SE & Co. KGaA",
+      "title": "Etanorm — Installation/Operating Manual",
+      "document_number": "1311.8/11-EN",
+      "edition_date": "2026-06-19",
+      "date_basis": "PDF copyright/version page",
+      "pages": 88,
+      "url": "https://live-commerce-proxy-e2e-sales.ksb.com/rest/v2/ksb/users/anonymous/odata/disfile?application=PDF&checksum=6bb7faceb209a2bd95a6fd6cf8385da16dbf52359196f7b20f6914f4bc13e21f&documentNumber=1311.8&documentPart=EN&documentType=YTO&documentVersion=11&extension=PDF&mimetype=application%2Fpdf&obsolete=true",
+      "product_url": "https://www.ksb.com/en-sk/lc/products/pump/dry-installed-pump/etanorm-etanorm-myflow-etanorm-pro/e04b",
+      "access": "complete official PDF obtained; relevant maintenance sections read and selected page images verified",
+      "raw_pdf_sha256": "67e264bc5d6237cafd77fa5a3a43e2e64750b379f4a27c0093ad646fddd4581e",
+      "role": "Primary normative source for a scoped, document-based Etanorm maintenance benchmark.",
+      "scope": "Apply only to equipment, configuration and operating envelope covered by this edition and the matching order data sheet.",
+      "anchors": {
+        "isolation": [
+          "2.7 p.10",
+          "7.3 p.55",
+          "7.4.1–7.4.2 pp.55–56"
+        ],
+        "coupling": [
+          "5.6 pp.32–33",
+          "6.1.4 p.41",
+          "7.2.2.1 p.51"
+        ],
+        "startup": [
+          "5.9 pp.37–38",
+          "6.1.1–6.1.5 pp.39–42",
+          "6.1.7 p.44"
+        ],
+        "lubrication": [
+          "6.1.2 pp.39–40",
+          "7.2.1 pp.49–50",
+          "7.2.3.1–7.2.3.2 pp.52–54"
+        ],
+        "seals": [
+          "6.1.3 pp.40–41",
+          "6.1.6 p.43"
+        ],
+        "faults": [
+          "8 pp.70–71",
+          "7.2.1 pp.49–50",
+          "6.1.1 p.39"
+        ]
+      }
+    },
+    {
+      "id": "M2",
+      "organization": "KSB SE & Co. KGaA",
+      "title": "Double Mechanical Seals for Etabloc, Etanorm Type Series — Back-to-Back Arrangement With Seal Supply System — Supplementary Operating Manual",
+      "document_number": "1311.801/06-EN",
+      "edition_date": "2025-07-10",
+      "date_basis": "PDF copyright/version page",
+      "pages": 12,
+      "url": "https://live-commerce-proxy-e2e-sales.ksb.com/rest/v2/ksb/users/anonymous/odata/disfile?application=PDF&checksum=64594a7a39d23b72327b3c364bfb0dc74fea72c18c264c28d261d580d046e865&documentNumber=1311.801&documentPart=EN&documentType=YTO&documentVersion=06&extension=PDF&mimetype=application%2Fpdf&obsolete=true",
+      "access": "complete official PDF obtained; pp.1–9 and 12 read; p.8 and edition page visually verified; pp.10–11 drawings not audited",
+      "raw_pdf_sha256": "495044dbf3f2e8a8433daab90a9f0dde3fd93ff5ee88fe55cb22159326031532",
+      "role": "Configuration-specific seal supplement, used with M1 and the matching order data sheet.",
+      "scope": "Etabloc/Etanorm specified back-to-back double mechanical seals with barrier-fluid system; p.8 also contains application-specific paint/ultrafiltrate requirements.",
+      "anchors": [
+        "1.1–1.2 p.4",
+        "1.4 pp.5–7",
+        "1.5.1–1.5.3 pp.7–9"
+      ],
+      "limitations": [
+        "Barrier-fluid pressure is not a synonym for generic flushing pressure.",
+        "The pressure setpoint is specified in the order data sheet; the manual does not establish a universal 1.5 bar threshold.",
+        "Do not generalize paint-application fluid recipes or numeric limits to other media."
+      ]
+    }
+  ],
+  "notes": [
+    "No new benchmark results or maintenance effectiveness results were produced.",
+    "A source PDF hash identifies the downloaded file bytes, not scientific correctness or a certified operating procedure.",
+    "Full third-party PDFs are not redistributed in this source pack."
+  ],
+  "comparison_manuals": [
+    {
+      "id": "M3",
+      "organization": "Grundfos",
+      "title": "NB, NBG — Installation and operating instructions",
+      "document_number": "96483177",
+      "edition": "0716; ECM 1189747",
+      "edition_year": 2016,
+      "pages": 34,
+      "url": "https://www.grundfos.com/content/dam/local/en-in/page-assets/support/documents/1_NB%20NBG.pdf",
+      "access": "official PDF obtained; relevant startup, maintenance and fault-finding sections read",
+      "raw_pdf_sha256": "e22561798cb42b350b81bd37b2019494ddd2c6b7c172ab378ba472018e85e107",
+      "role": "cross-model comparison only, excluded from primary Etanorm gold",
+      "limitation": "Not a 2024–2026 publication; operating values must not be transferred to Etanorm."
+    }
+  ]
+}

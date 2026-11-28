@@ -1,0 +1,428 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OntoRAG-SOP 2R unresolved run configuration requirements",
+  "description": "Required fields have no defaults. This is a blank future-data protocol, not evidence of completed experiments.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "ontorag-2r.1"
+    },
+    "experiment_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "protocol_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "preregistered_plan_locator": {
+      "type": "string",
+      "minLength": 1
+    },
+    "preregistered_plan_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "frozen_at_utc": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "frozen_release_locator": {
+      "type": "string",
+      "minLength": 1
+    },
+    "master_seed": {
+      "type": "integer"
+    },
+    "prng_algorithm": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seed_derivation_algorithm": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input_bundle_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "serialization_profile_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_hashes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "corpus": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "ontology": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "domain_tuples": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "dev_templates": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "heldout_templates": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "risk_policy": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "gold_rubric": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "environment_lock": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "corpus",
+        "ontology",
+        "domain_tuples",
+        "dev_templates",
+        "heldout_templates",
+        "risk_policy",
+        "gold_rubric",
+        "environment_lock"
+      ]
+    },
+    "code_commit_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "system_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generator_model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generator_snapshot_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "snapshot_resolution": {
+      "enum": [
+        "exact",
+        "provider_alias_only",
+        "provider_not_exposed"
+      ]
+    },
+    "decoding_settings": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "temperature": {
+          "type": "number",
+          "minimum": 0
+        },
+        "top_p": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "max_output_tokens": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "seed": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "seed_support": {
+          "enum": [
+            "used",
+            "unsupported",
+            "not_requested"
+          ]
+        }
+      },
+      "required": [
+        "temperature",
+        "top_p",
+        "max_output_tokens",
+        "seed",
+        "seed_support"
+      ]
+    },
+    "retrieval_settings": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "chunker_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "embedding_model_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "reranker_model_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "top_k": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_evidence_tokens": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "graph_hops": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ranking_weight_lambda": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "conflict_penalty_mu": {
+          "type": "number",
+          "minimum": 0
+        },
+        "stale_penalty_nu": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "chunker_version",
+        "embedding_model_id",
+        "reranker_model_id",
+        "top_k",
+        "max_evidence_tokens",
+        "graph_hops",
+        "ranking_weight_lambda",
+        "conflict_penalty_mu",
+        "stale_penalty_nu"
+      ]
+    },
+    "grounding_support_checker_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "grounding_support_threshold": {
+      "type": "number"
+    },
+    "risk_decision_policy_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "risk_decision_policy_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "gold_blinding_policy_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime_hardware": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cpu_model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ram_gb": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "gpu_model": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "gpu_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "gpu_memory_gb": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "remote_inference_endpoint_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "cpu_model",
+        "ram_gb",
+        "gpu_model",
+        "gpu_count",
+        "gpu_memory_gb",
+        "remote_inference_endpoint_version"
+      ]
+    },
+    "timing_protocol": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "clock_source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "warmup_runs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "repetitions_per_item": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cache_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "request_order_seed": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "clock_source",
+        "warmup_runs",
+        "repetitions_per_item",
+        "cache_policy",
+        "request_order_seed"
+      ]
+    },
+    "primary_comparisons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "system_a": {
+            "type": "string",
+            "minLength": 1
+          },
+          "system_b": {
+            "type": "string",
+            "minLength": 1
+          },
+          "metric": {
+            "type": "string",
+            "minLength": 1
+          },
+          "family_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "system_a",
+          "system_b",
+          "metric",
+          "family_id"
+        ]
+      },
+      "minItems": 1
+    },
+    "statistical_plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "analysis_unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cluster_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bootstrap_resamples": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "bootstrap_seed": {
+          "type": "integer"
+        },
+        "binary_test": {
+          "type": "string",
+          "minLength": 1
+        },
+        "multiplicity_method": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "analysis_unit",
+        "cluster_key",
+        "bootstrap_resamples",
+        "bootstrap_seed",
+        "binary_test",
+        "multiplicity_method"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "experiment_id",
+    "protocol_version",
+    "preregistered_plan_locator",
+    "preregistered_plan_sha256",
+    "frozen_at_utc",
+    "frozen_release_locator",
+    "master_seed",
+    "prng_algorithm",
+    "seed_derivation_algorithm",
+    "input_bundle_sha256",
+    "serialization_profile_id",
+    "source_hashes",
+    "code_commit_id",
+    "system_id",
+    "generator_model_id",
+    "generator_snapshot_id",
+    "snapshot_resolution",
+    "decoding_settings",
+    "retrieval_settings",
+    "grounding_support_checker_version",
+    "grounding_support_threshold",
+    "risk_decision_policy_version",
+    "risk_decision_policy_sha256",
+    "gold_blinding_policy_version",
+    "runtime_hardware",
+    "timing_protocol",
+    "primary_comparisons",
+    "statistical_plan"
+  ],
+  "$defs": {}
+}
