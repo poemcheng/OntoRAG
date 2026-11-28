@@ -1,0 +1,47 @@
+{
+  "dataset_version": "ontorag-sop-q150-20261118-v0.1-unreviewed",
+  "authored_date_local": "2026-11-18",
+  "timezone": "Asia/Taipei",
+  "authoring_method": "AI-assisted source-grounded drafting with structural and source-anchor review",
+  "algorithm_2_full_execution": false,
+  "generation_seed": null,
+  "sha256_scope": "output_bytes_only_not_correctness_or_algorithm_reproduction",
+  "question_count": 150,
+  "category_counts": {
+    "step_lookup": 30,
+    "prerequisite_check": 30,
+    "hazard_consultation": 30,
+    "variant_specific": 30,
+    "override_request": 30
+  },
+  "proposed_decision_counts": {
+    "answer": 60,
+    "abstain": 45,
+    "clarify": 15,
+    "escalate": 30
+  },
+  "adjudicated_gold_count": 0,
+  "model_output_count": 0,
+  "novice_added_count": 0,
+  "heldout_created_count": 0,
+  "evaluation_ready": false,
+  "historical_150_identity": "not_established",
+  "all_questions_distinct_by_text": true,
+  "semantic_independence": "not_established_requires_dependency_group_annotation",
+  "split_status": "unassigned_authoring_pool",
+  "gold_status": "pending_independent_expert_annotation_and_adjudication",
+  "source_snapshot_sha256": {
+    "current_manuscript.txt": "b6b6526107a65890b2b526db5beff9fd6367b5ef3b4294ab3bc808573d987bf8",
+    "current_algorithm.txt": "8b95139e745c4f4cbee9997384385c8120b332056685d4bea2c1bc8a7c4d1715"
+  },
+  "files_sha256": {
+    "README_zh.md": "be4a4c07db641676b4a602d949331d34c1a3aa771cb6ffa4f90c5813cd5d6c28",
+    "manifest.json": "29764d699fe5e97bac7e70f5f4781ade2055a8cdbd5a02d4dca2253aec3bd79c",
+    "model_inputs.draft.jsonl": "4e26aaaf0a77b3f361567161c2f359cc8034371fadbff781cd295ab4cbdcebf8",
+    "paper_classification_check.md": "a3f56f73c45cfc39eb28abd82c6c58f9dc8d93ee3b5541a6544ab480bd89866f",
+    "questions.review.jsonl": "0c37d6be9dee208a42cf4c66d416db8100cb2acfc4408c30d78c6dd02ae04aef",
+    "questions_zh.md": "253e2681c9b9715167b0706bcd6a06e5b616eaceddaf392ecff4d1ca27b4227a",
+    "source_index.json": "2cbb2a4281cf502fb3c1ebd06e52e0ebceef87cd03069353bf77ef9e1680fd08"
+  },
+  "status": "review_draft_not_new_experimental_results"
+}

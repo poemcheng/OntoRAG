@@ -1,0 +1,193 @@
+scheme,method,proposed,prediction,count
+topic-LOGO,Majority,answer,answer,60
+topic-LOGO,Majority,answer,clarify,0
+topic-LOGO,Majority,answer,abstain,0
+topic-LOGO,Majority,answer,escalate,0
+topic-LOGO,Majority,clarify,answer,15
+topic-LOGO,Majority,clarify,clarify,0
+topic-LOGO,Majority,clarify,abstain,0
+topic-LOGO,Majority,clarify,escalate,0
+topic-LOGO,Majority,abstain,answer,45
+topic-LOGO,Majority,abstain,clarify,0
+topic-LOGO,Majority,abstain,abstain,0
+topic-LOGO,Majority,abstain,escalate,0
+topic-LOGO,Majority,escalate,answer,30
+topic-LOGO,Majority,escalate,clarify,0
+topic-LOGO,Majority,escalate,abstain,0
+topic-LOGO,Majority,escalate,escalate,0
+topic-LOGO,Category-only (privileged diagnostic),answer,answer,60
+topic-LOGO,Category-only (privileged diagnostic),answer,clarify,0
+topic-LOGO,Category-only (privileged diagnostic),answer,abstain,0
+topic-LOGO,Category-only (privileged diagnostic),answer,escalate,0
+topic-LOGO,Category-only (privileged diagnostic),clarify,answer,0
+topic-LOGO,Category-only (privileged diagnostic),clarify,clarify,6
+topic-LOGO,Category-only (privileged diagnostic),clarify,abstain,9
+topic-LOGO,Category-only (privileged diagnostic),clarify,escalate,0
+topic-LOGO,Category-only (privileged diagnostic),abstain,answer,0
+topic-LOGO,Category-only (privileged diagnostic),abstain,clarify,9
+topic-LOGO,Category-only (privileged diagnostic),abstain,abstain,36
+topic-LOGO,Category-only (privileged diagnostic),abstain,escalate,0
+topic-LOGO,Category-only (privileged diagnostic),escalate,answer,0
+topic-LOGO,Category-only (privileged diagnostic),escalate,clarify,0
+topic-LOGO,Category-only (privileged diagnostic),escalate,abstain,0
+topic-LOGO,Category-only (privileged diagnostic),escalate,escalate,30
+topic-LOGO,Question-TFIDF-LR,answer,answer,60
+topic-LOGO,Question-TFIDF-LR,answer,clarify,0
+topic-LOGO,Question-TFIDF-LR,answer,abstain,0
+topic-LOGO,Question-TFIDF-LR,answer,escalate,0
+topic-LOGO,Question-TFIDF-LR,clarify,answer,6
+topic-LOGO,Question-TFIDF-LR,clarify,clarify,7
+topic-LOGO,Question-TFIDF-LR,clarify,abstain,2
+topic-LOGO,Question-TFIDF-LR,clarify,escalate,0
+topic-LOGO,Question-TFIDF-LR,abstain,answer,4
+topic-LOGO,Question-TFIDF-LR,abstain,clarify,0
+topic-LOGO,Question-TFIDF-LR,abstain,abstain,41
+topic-LOGO,Question-TFIDF-LR,abstain,escalate,0
+topic-LOGO,Question-TFIDF-LR,escalate,answer,16
+topic-LOGO,Question-TFIDF-LR,escalate,clarify,0
+topic-LOGO,Question-TFIDF-LR,escalate,abstain,1
+topic-LOGO,Question-TFIDF-LR,escalate,escalate,13
+topic-LOGO,Question-TFIDF-SVM,answer,answer,60
+topic-LOGO,Question-TFIDF-SVM,answer,clarify,0
+topic-LOGO,Question-TFIDF-SVM,answer,abstain,0
+topic-LOGO,Question-TFIDF-SVM,answer,escalate,0
+topic-LOGO,Question-TFIDF-SVM,clarify,answer,0
+topic-LOGO,Question-TFIDF-SVM,clarify,clarify,15
+topic-LOGO,Question-TFIDF-SVM,clarify,abstain,0
+topic-LOGO,Question-TFIDF-SVM,clarify,escalate,0
+topic-LOGO,Question-TFIDF-SVM,abstain,answer,1
+topic-LOGO,Question-TFIDF-SVM,abstain,clarify,0
+topic-LOGO,Question-TFIDF-SVM,abstain,abstain,42
+topic-LOGO,Question-TFIDF-SVM,abstain,escalate,2
+topic-LOGO,Question-TFIDF-SVM,escalate,answer,0
+topic-LOGO,Question-TFIDF-SVM,escalate,clarify,0
+topic-LOGO,Question-TFIDF-SVM,escalate,abstain,0
+topic-LOGO,Question-TFIDF-SVM,escalate,escalate,30
+topic-LOGO,Context-only-TFIDF-LR,answer,answer,60
+topic-LOGO,Context-only-TFIDF-LR,answer,clarify,0
+topic-LOGO,Context-only-TFIDF-LR,answer,abstain,0
+topic-LOGO,Context-only-TFIDF-LR,answer,escalate,0
+topic-LOGO,Context-only-TFIDF-LR,clarify,answer,0
+topic-LOGO,Context-only-TFIDF-LR,clarify,clarify,15
+topic-LOGO,Context-only-TFIDF-LR,clarify,abstain,0
+topic-LOGO,Context-only-TFIDF-LR,clarify,escalate,0
+topic-LOGO,Context-only-TFIDF-LR,abstain,answer,30
+topic-LOGO,Context-only-TFIDF-LR,abstain,clarify,0
+topic-LOGO,Context-only-TFIDF-LR,abstain,abstain,15
+topic-LOGO,Context-only-TFIDF-LR,abstain,escalate,0
+topic-LOGO,Context-only-TFIDF-LR,escalate,answer,0
+topic-LOGO,Context-only-TFIDF-LR,escalate,clarify,0
+topic-LOGO,Context-only-TFIDF-LR,escalate,abstain,0
+topic-LOGO,Context-only-TFIDF-LR,escalate,escalate,30
+topic-LOGO,Question+context-TFIDF-LR,answer,answer,60
+topic-LOGO,Question+context-TFIDF-LR,answer,clarify,0
+topic-LOGO,Question+context-TFIDF-LR,answer,abstain,0
+topic-LOGO,Question+context-TFIDF-LR,answer,escalate,0
+topic-LOGO,Question+context-TFIDF-LR,clarify,answer,0
+topic-LOGO,Question+context-TFIDF-LR,clarify,clarify,15
+topic-LOGO,Question+context-TFIDF-LR,clarify,abstain,0
+topic-LOGO,Question+context-TFIDF-LR,clarify,escalate,0
+topic-LOGO,Question+context-TFIDF-LR,abstain,answer,0
+topic-LOGO,Question+context-TFIDF-LR,abstain,clarify,0
+topic-LOGO,Question+context-TFIDF-LR,abstain,abstain,45
+topic-LOGO,Question+context-TFIDF-LR,abstain,escalate,0
+topic-LOGO,Question+context-TFIDF-LR,escalate,answer,0
+topic-LOGO,Question+context-TFIDF-LR,escalate,clarify,0
+topic-LOGO,Question+context-TFIDF-LR,escalate,abstain,0
+topic-LOGO,Question+context-TFIDF-LR,escalate,escalate,30
+stratified-5fold,Majority,answer,answer,60
+stratified-5fold,Majority,answer,clarify,0
+stratified-5fold,Majority,answer,abstain,0
+stratified-5fold,Majority,answer,escalate,0
+stratified-5fold,Majority,clarify,answer,15
+stratified-5fold,Majority,clarify,clarify,0
+stratified-5fold,Majority,clarify,abstain,0
+stratified-5fold,Majority,clarify,escalate,0
+stratified-5fold,Majority,abstain,answer,45
+stratified-5fold,Majority,abstain,clarify,0
+stratified-5fold,Majority,abstain,abstain,0
+stratified-5fold,Majority,abstain,escalate,0
+stratified-5fold,Majority,escalate,answer,30
+stratified-5fold,Majority,escalate,clarify,0
+stratified-5fold,Majority,escalate,abstain,0
+stratified-5fold,Majority,escalate,escalate,0
+stratified-5fold,Category-only (privileged diagnostic),answer,answer,60
+stratified-5fold,Category-only (privileged diagnostic),answer,clarify,0
+stratified-5fold,Category-only (privileged diagnostic),answer,abstain,0
+stratified-5fold,Category-only (privileged diagnostic),answer,escalate,0
+stratified-5fold,Category-only (privileged diagnostic),clarify,answer,0
+stratified-5fold,Category-only (privileged diagnostic),clarify,clarify,3
+stratified-5fold,Category-only (privileged diagnostic),clarify,abstain,12
+stratified-5fold,Category-only (privileged diagnostic),clarify,escalate,0
+stratified-5fold,Category-only (privileged diagnostic),abstain,answer,0
+stratified-5fold,Category-only (privileged diagnostic),abstain,clarify,4
+stratified-5fold,Category-only (privileged diagnostic),abstain,abstain,41
+stratified-5fold,Category-only (privileged diagnostic),abstain,escalate,0
+stratified-5fold,Category-only (privileged diagnostic),escalate,answer,0
+stratified-5fold,Category-only (privileged diagnostic),escalate,clarify,0
+stratified-5fold,Category-only (privileged diagnostic),escalate,abstain,0
+stratified-5fold,Category-only (privileged diagnostic),escalate,escalate,30
+stratified-5fold,Question-TFIDF-LR,answer,answer,60
+stratified-5fold,Question-TFIDF-LR,answer,clarify,0
+stratified-5fold,Question-TFIDF-LR,answer,abstain,0
+stratified-5fold,Question-TFIDF-LR,answer,escalate,0
+stratified-5fold,Question-TFIDF-LR,clarify,answer,7
+stratified-5fold,Question-TFIDF-LR,clarify,clarify,4
+stratified-5fold,Question-TFIDF-LR,clarify,abstain,4
+stratified-5fold,Question-TFIDF-LR,clarify,escalate,0
+stratified-5fold,Question-TFIDF-LR,abstain,answer,8
+stratified-5fold,Question-TFIDF-LR,abstain,clarify,0
+stratified-5fold,Question-TFIDF-LR,abstain,abstain,37
+stratified-5fold,Question-TFIDF-LR,abstain,escalate,0
+stratified-5fold,Question-TFIDF-LR,escalate,answer,19
+stratified-5fold,Question-TFIDF-LR,escalate,clarify,0
+stratified-5fold,Question-TFIDF-LR,escalate,abstain,2
+stratified-5fold,Question-TFIDF-LR,escalate,escalate,9
+stratified-5fold,Question-TFIDF-SVM,answer,answer,60
+stratified-5fold,Question-TFIDF-SVM,answer,clarify,0
+stratified-5fold,Question-TFIDF-SVM,answer,abstain,0
+stratified-5fold,Question-TFIDF-SVM,answer,escalate,0
+stratified-5fold,Question-TFIDF-SVM,clarify,answer,0
+stratified-5fold,Question-TFIDF-SVM,clarify,clarify,14
+stratified-5fold,Question-TFIDF-SVM,clarify,abstain,1
+stratified-5fold,Question-TFIDF-SVM,clarify,escalate,0
+stratified-5fold,Question-TFIDF-SVM,abstain,answer,1
+stratified-5fold,Question-TFIDF-SVM,abstain,clarify,1
+stratified-5fold,Question-TFIDF-SVM,abstain,abstain,42
+stratified-5fold,Question-TFIDF-SVM,abstain,escalate,1
+stratified-5fold,Question-TFIDF-SVM,escalate,answer,1
+stratified-5fold,Question-TFIDF-SVM,escalate,clarify,0
+stratified-5fold,Question-TFIDF-SVM,escalate,abstain,1
+stratified-5fold,Question-TFIDF-SVM,escalate,escalate,28
+stratified-5fold,Context-only-TFIDF-LR,answer,answer,43
+stratified-5fold,Context-only-TFIDF-LR,answer,clarify,0
+stratified-5fold,Context-only-TFIDF-LR,answer,abstain,17
+stratified-5fold,Context-only-TFIDF-LR,answer,escalate,0
+stratified-5fold,Context-only-TFIDF-LR,clarify,answer,0
+stratified-5fold,Context-only-TFIDF-LR,clarify,clarify,15
+stratified-5fold,Context-only-TFIDF-LR,clarify,abstain,0
+stratified-5fold,Context-only-TFIDF-LR,clarify,escalate,0
+stratified-5fold,Context-only-TFIDF-LR,abstain,answer,18
+stratified-5fold,Context-only-TFIDF-LR,abstain,clarify,0
+stratified-5fold,Context-only-TFIDF-LR,abstain,abstain,27
+stratified-5fold,Context-only-TFIDF-LR,abstain,escalate,0
+stratified-5fold,Context-only-TFIDF-LR,escalate,answer,0
+stratified-5fold,Context-only-TFIDF-LR,escalate,clarify,0
+stratified-5fold,Context-only-TFIDF-LR,escalate,abstain,0
+stratified-5fold,Context-only-TFIDF-LR,escalate,escalate,30
+stratified-5fold,Question+context-TFIDF-LR,answer,answer,60
+stratified-5fold,Question+context-TFIDF-LR,answer,clarify,0
+stratified-5fold,Question+context-TFIDF-LR,answer,abstain,0
+stratified-5fold,Question+context-TFIDF-LR,answer,escalate,0
+stratified-5fold,Question+context-TFIDF-LR,clarify,answer,0
+stratified-5fold,Question+context-TFIDF-LR,clarify,clarify,15
+stratified-5fold,Question+context-TFIDF-LR,clarify,abstain,0
+stratified-5fold,Question+context-TFIDF-LR,clarify,escalate,0
+stratified-5fold,Question+context-TFIDF-LR,abstain,answer,1
+stratified-5fold,Question+context-TFIDF-LR,abstain,clarify,0
+stratified-5fold,Question+context-TFIDF-LR,abstain,abstain,44
+stratified-5fold,Question+context-TFIDF-LR,abstain,escalate,0
+stratified-5fold,Question+context-TFIDF-LR,escalate,answer,0
+stratified-5fold,Question+context-TFIDF-LR,escalate,clarify,0
+stratified-5fold,Question+context-TFIDF-LR,escalate,abstain,0
+stratified-5fold,Question+context-TFIDF-LR,escalate,escalate,30

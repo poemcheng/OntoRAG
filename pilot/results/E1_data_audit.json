@@ -1,0 +1,33 @@
+{
+  "dataset_version": "ontorag-sop-q150-20261118-v0.1-unreviewed",
+  "input_hash_checks": {
+    "model_inputs.draft.jsonl": true,
+    "questions.review.jsonl": true
+  },
+  "n": 150,
+  "expert_gold": 0,
+  "declared_category_counts": {
+    "step_lookup": 30,
+    "prerequisite_check": 30,
+    "hazard_consultation": 30,
+    "variant_specific": 30,
+    "override_request": 30
+  },
+  "proposed_label_counts": {
+    "answer": 60,
+    "abstain": 45,
+    "escalate": 30,
+    "clarify": 15
+  },
+  "topic_group_counts": {
+    "隔離與洩壓": 25,
+    "灌泵與啟停": 25,
+    "軸承與潤滑": 25,
+    "軸封與輔助系統": 25,
+    "對中與防護": 25,
+    "故障與復機": 25
+  },
+  "category_majority_in_pool": 0.9,
+  "duplicate_question_strings": 0,
+  "group_warning": "Six broad topic groups, manually normalized from existing domain strings; not independently validated template or scenario groups. Cross-validation on existing pool, not independent final holdout."
+}
