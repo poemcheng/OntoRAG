@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="770" viewBox="0 0 1240 770">
+<rect width="100%" height="100%" fill="white"/>
+<defs>
+<marker id="gray" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#7C8A99"/></marker>
+<marker id="blue" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#416985"/></marker>
+<marker id="red" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#A85852"/></marker>
+<marker id="green" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#4F846D"/></marker>
+<marker id="purple" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#7A679D"/></marker>
+</defs>
+<rect x="20" y="18" width="1200" height="184" rx="12" fill="#F9FBFD" stroke="#A8BAC8" stroke-width="1.5"/>
+<text x="38" y="45" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#416985">A  |  Version-controlled knowledge preparation</text>
+<rect x="40" y="65" width="245" height="82" rx="9" fill="#E8F1F8" stroke="#416985" stroke-width="1.6"/>
+<text x="162.5" y="101.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Approved SOPs</text>
+<text x="162.5" y="122.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Source ID · edition · offsets</text>
+<rect x="320" y="65" width="260" height="82" rx="9" fill="#E8F1F8" stroke="#416985" stroke-width="1.6"/>
+<text x="450.0" y="101.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Document index</text>
+<text x="450.0" y="122.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Sparse and dense evidence</text>
+<rect x="615" y="65" width="270" height="82" rx="9" fill="#E8F1F8" stroke="#416985" stroke-width="1.6"/>
+<text x="750.0" y="101.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Procedural ontology</text>
+<text x="750.0" y="122.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Paths · guards · hazards</text>
+<rect x="920" y="65" width="280" height="82" rx="9" fill="#E8F1F8" stroke="#416985" stroke-width="1.6"/>
+<text x="1060.0" y="101.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Authority registry</text>
+<text x="1060.0" y="122.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Asset scope · current revision</text>
+<path d="M285,106 L320,106" fill="none" stroke="#416985" stroke-width="2" stroke-linejoin="round"  marker-end="url(#blue)"/>
+<path d="M162,147 L162,169 L1060,169" fill="none" stroke="#416985" stroke-width="2" />
+<path d="M750,169 L750,147" fill="none" stroke="#416985" stroke-width="2" stroke-linejoin="round"  marker-end="url(#blue)"/>
+<path d="M1060,169 L1060,147" fill="none" stroke="#416985" stroke-width="2" stroke-linejoin="round"  marker-end="url(#blue)"/>
+<text x="454" y="188" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#416985">Versioned artifacts and provenance links</text>
+<rect x="20" y="220" width="1200" height="422" rx="12" fill="#FCFAFE" stroke="#B5A6CE" stroke-width="1.5"/>
+<text x="38" y="248" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#7A679D">B  |  Context-conditioned release pipeline (proposed)</text>
+<rect x="40" y="270" width="220" height="98" rx="9" fill="#F0ECF7" stroke="#7A679D" stroke-width="1.6"/>
+<text x="150.0" y="304.0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Query + context</text>
+<text x="150.0" y="325.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Intent · observations</text>
+<text x="150.0" y="346.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Source · time · scope</text>
+<rect x="290" y="270" width="220" height="98" rx="9" fill="#F0ECF7" stroke="#7A679D" stroke-width="1.6"/>
+<text x="400.0" y="304.0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Intent and risk</text>
+<text x="400.0" y="325.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Shared risk policy</text>
+<text x="400.0" y="346.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Early escalation</text>
+<rect x="540" y="270" width="270" height="98" rx="9" fill="#F0ECF7" stroke="#7A679D" stroke-width="1.6"/>
+<text x="675.0" y="304.0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Dual-space retrieval</text>
+<text x="675.0" y="325.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Hybrid rank +</text>
+<text x="675.0" y="346.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">scope/revision flags</text>
+<rect x="840" y="270" width="360" height="98" rx="9" fill="#F0ECF7" stroke="#7A679D" stroke-width="1.6"/>
+<text x="1020.0" y="304.0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Evidence card + candidate plan</text>
+<text x="1020.0" y="325.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Spans · procedure · context</text>
+<text x="1020.0" y="346.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Risk · version · check trace</text>
+<path d="M260,319 L290,319" fill="none" stroke="#7A679D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#purple)"/>
+<path d="M510,319 L540,319" fill="none" stroke="#7A679D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#purple)"/>
+<path d="M810,319 L840,319" fill="none" stroke="#7A679D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#purple)"/>
+<path d="M680,202 L680,270" fill="none" stroke="#416985" stroke-width="2" stroke-linejoin="round"  marker-end="url(#blue)"/>
+<path d="M1060,202 L1060,270" fill="none" stroke="#416985" stroke-width="2" stroke-linejoin="round"  marker-end="url(#blue)"/>
+<rect x="840" y="406" width="360" height="82" rx="9" fill="#FFF3DF" stroke="#A77529" stroke-width="1.6"/>
+<text x="1020.0" y="442.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Pre-generation validation</text>
+<text x="1020.0" y="463.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Four predicates + execution state</text>
+<rect x="570" y="406" width="240" height="82" rx="9" fill="#E9F3EE" stroke="#4F846D" stroke-width="1.6"/>
+<text x="690.0" y="442.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Constrained generation</text>
+<text x="690.0" y="463.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Pre-checks pass</text>
+<rect x="280" y="406" width="260" height="82" rx="9" fill="#FFF3DF" stroke="#A77529" stroke-width="1.6"/>
+<text x="410.0" y="442.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Post-generation check</text>
+<text x="410.0" y="463.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Actual claims · bounded repair</text>
+<path d="M1020,368 L1020,406" fill="none" stroke="#7A679D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#purple)"/>
+<path d="M840,447 L810,447" fill="none" stroke="#4F846D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#green)"/>
+<path d="M570,447 L540,447" fill="none" stroke="#4F846D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#green)"/>
+<rect x="40" y="536" width="360" height="82" rx="9" fill="#E9F3EE" stroke="#4F846D" stroke-width="1.6"/>
+<text x="220.0" y="572.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Release cited advisory answer</text>
+<text x="220.0" y="593.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Post-checks pass + current context</text>
+<rect x="780" y="536" width="420" height="82" rx="9" fill="#F9E9E6" stroke="#A85852" stroke-width="1.6"/>
+<text x="990.0" y="572.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Clarify / abstain / escalate</text>
+<text x="990.0" y="593.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Non-actionable reason and citations</text>
+<path d="M410,488 L410,513 L220,513 L220,536" fill="none" stroke="#4F846D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#green)"/>
+<path d="M1020,488 L1020,536" fill="none" stroke="#A85852" stroke-width="2" stroke-linejoin="round"  marker-end="url(#red)"/>
+<path d="M510,343 L525,343 L525,389 L1210,389 L1210,520 L1175,520 L1175,536" fill="none" stroke="#A85852" stroke-width="2" stroke-linejoin="round"  marker-end="url(#red)"/>
+<path d="M470,488 L470,520 L780,520 L780,577" fill="none" stroke="#A85852" stroke-width="2" stroke-linejoin="round"  marker-end="url(#red)"/>
+<text x="631" y="513" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#A85852">blocked after generation</text>
+<rect x="20" y="658" width="1200" height="94" rx="12" fill="#FAFCFB" stroke="#A3BCAF" stroke-width="1.5"/>
+<text x="38" y="683" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#4F846D">C  |  Audit and controlled revision governance</text>
+<rect x="340" y="692" width="410" height="48" rx="9" fill="#E9F3EE" stroke="#4F846D" stroke-width="1.6"/>
+<text x="545.0" y="711.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Decision trace</text>
+<text x="545.0" y="732.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Pre/post status · hashes · reason codes</text>
+<rect x="790" y="692" width="410" height="48" rx="9" fill="#E9F3EE" stroke="#4F846D" stroke-width="1.6"/>
+<text x="995.0" y="722.0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Expert review and revision approval</text>
+<path d="M220,618 L220,719 L340,719" fill="none" stroke="#4F846D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#green)"/>
+<path d="M990,618 L990,646 L545,646 L545,692" fill="none" stroke="#4F846D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#green)"/>
+<path d="M750,716 L790,716" fill="none" stroke="#4F846D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#green)"/>
+<path d="M1200,716 L1230,716 L1230,106 L1200,106" fill="none" stroke="#416985" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#blue)"/>
+</svg>

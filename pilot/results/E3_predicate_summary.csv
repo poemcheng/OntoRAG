@@ -1,0 +1,9 @@
+stage,predicate,n,correct,accuracy
+post,Applicable,156,156,1.0
+post,Grounded,156,156,1.0
+post,HazardPreserved,156,156,1.0
+post,PathConsistent,156,156,1.0
+pre,Applicable,156,156,1.0
+pre,Grounded,156,156,1.0
+pre,HazardPreserved,156,156,1.0
+pre,PathConsistent,156,156,1.0

@@ -1,0 +1,23 @@
+# Exploratory validation and software verification — results replacement draft
+
+This is a supplementary experimental subsection, not a substitute for the final comparative QA evaluation. The previous reported accuracy and unsafe-answer rate are not independently reproduced here.
+
+## Benchmark shortcut diagnosis
+
+The 150-item review draft contains 60 proposed answer, 45 abstain, 15 clarify, and 30 escalate decisions; no item has an independently adjudicated gold label. To test whether the draft permits superficial prediction, we performed leave-one-topic-out cross-validation over six topical groups (25 items per group). A character 2–4-gram TF-IDF linear SVM, without document retrieval or ontology access, reproduced 147 of 150 proposed decisions (98.0%; macro-F1 0.9812). A question-and-context logistic regression reproduced all 150 decisions, indicating that the drafted language and contextual wording strongly encode the proposed targets. These results do not measure procedural reasoning or answer-content correctness. The 98.0% and 100% agreement scores are therefore treated as evidence of benchmark vulnerability, motivating independently derived labels, controlled counterfactuals, and a genuinely held-out procedure-family evaluation. The SVM-versus-question-LR difference was 17.33 percentage points (unadjusted six-topic cluster bootstrap interval [11.33, 24.00] pp; Holm-adjusted topic sign-flip p=.09375). Given the small number of topic groups and overlapping cross-validation training sets, these analyses are exploratory rather than confirmatory.
+
+## Retrieval smoke test
+
+Using 13 unreviewed manual-derived paraphrases and 15 canonical demonstration queries, BM25 achieved 12/15 top-one hits and RRF achieved 13/15; both achieved 14/15 top-three hits against the pre-existing draft reference bindings. Among five paired novice variants, RRF top-three hits increased from 2/5 with query text alone to 4/5 with observable configuration and observation text. The corpus and queries share an authoring origin, and the reference spans and novice equivalence are not independently adjudicated. These values therefore verify the retrieval pipeline and identify candidate robustness improvements rather than establishing population-level retrieval performance.
+
+## Structured validation and release-control tests
+
+We instantiated 156 deliberately constructed fixtures from 13 draft procedural rules, comprising a clean case, unknown and violated contextual states, an override case, and four types of single faults introduced before or after the simulated generation stage. The same candidate structures and risk policy were supplied to risk-only, pre-only, post-only, and dual-stage controls. The post-only and dual-stage variants each routed all 156 fixtures according to the constructed test oracle; both released only the 13 clean cases. The pre-only variant released 52 cases with post-stage faults, demonstrating why validation of the final representation is necessary. The dual-stage variant triggered 65 simulated generation branches, versus 143 for post-only (54.55% fewer). This comparison establishes a software-level opportunity for early rejection, not an empirical difference in natural-language answer safety or measured inference latency. All 1,248 forced isolated predicate checks agreed with their injected fault labels. Since the faults and reference structures are designed for deterministic verification, these are unit-test results rather than expert-scored predicate performance estimates.
+
+## Decision-router contract audit
+
+An exhaustive finite-state test of the supplied draft router (version 0.1.1) against the stricter revised policy enumerated 20,736 combinations of predicate and execution status, risk, source conflict/gap, and operator-resolvability metadata. In 65 combinations, the original router requested clarification for a check that had not been executed, rather than abstaining. A targeted guard after the known-failure and escalation checks distinguishes unexecuted predicates from genuine, operator-resolvable contextual unknowns. The revised routing function matched the contract in all enumerated combinations. These deliberately adversarial states are software specification tests, not estimates of field-event frequencies.
+
+## Evidence boundary
+
+Full comparative efficacy remains unestablished. The final study requires independently adjudicated labels, new grouped holdout questions, a versioned source corpus and matched LLM/GraphRAG/rule-based baselines, and item-level independent assessments of the actual text released. The historical aggregate performance figures must not be reported as reproduced by these exploratory experiments.

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="755" viewBox="0 0 1240 755">
+<rect width="100%" height="100%" fill="white"/>
+<defs>
+<marker id="gray" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#7C8A99"/></marker>
+<marker id="blue" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#416985"/></marker>
+<marker id="red" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#A85852"/></marker>
+<marker id="green" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#4F846D"/></marker>
+<marker id="purple" markerWidth="7" markerHeight="7" refX="6.4" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#7A679D"/></marker>
+</defs>
+<rect x="20" y="20" width="585" height="640" rx="12" fill="#F9FBFD" stroke="#A8BAC8" stroke-width="1.5"/>
+<rect x="635" y="20" width="585" height="640" rx="12" fill="#FCFAFE" stroke="#B5A6CE" stroke-width="1.5"/>
+<text x="40" y="51" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="start" fill="#416985">A  |  Pre-generation decision priority</text>
+<text x="655" y="51" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="start" fill="#7A679D">B  |  Post-generation validation</text>
+<rect x="45" y="70" width="535" height="68" rx="9" fill="#E8F1F8" stroke="#416985" stroke-width="1.6"/>
+<text x="312.5" y="99.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Query, intent, risk and operational context</text>
+<text x="312.5" y="120.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Create audit card; initialize checks as not evaluated</text>
+<path d="M312,138 L312,158" fill="none" stroke="#7C8A99" stroke-width="2" stroke-linejoin="round"  marker-end="url(#gray)"/>
+<text x="312" y="179" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#416985">Evaluate the following rules in priority order</text>
+<rect x="45" y="195" width="535" height="59" rx="7" fill="white" stroke="#B0BDCA" stroke-width="1.3"/>
+<rect x="52" y="204" width="40" height="40" rx="6" fill="#E8F1F8" stroke="#416985" stroke-width="1.3"/>
+<text x="72" y="230" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#416985">1</text>
+<text x="104" y="224.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#203347">Mandatory escalation?</text>
+<rect x="405" y="205" width="165" height="39" rx="6" fill="#F9E9E6" stroke="#A85852" stroke-width="1.2"/>
+<text x="487" y="230" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#A85852">ESCALATE</text>
+<text x="395" y="211" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#A85852">Yes</text>
+<path d="M312,254 L312,271" fill="none" stroke="#7C8A99" stroke-width="2" stroke-linejoin="round"  marker-end="url(#gray)"/>
+<text x="323" y="267" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#536675">No: retrieve and evaluate plan</text>
+<rect x="45" y="271" width="535" height="59" rx="7" fill="white" stroke="#B0BDCA" stroke-width="1.3"/>
+<rect x="52" y="280" width="40" height="40" rx="6" fill="#E8F1F8" stroke="#416985" stroke-width="1.3"/>
+<text x="72" y="306" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#416985">2</text>
+<text x="104" y="291.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#203347">Known blocker or source</text>
+<text x="104" y="309.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#203347">gap/conflict?</text>
+<rect x="405" y="281" width="165" height="39" rx="6" fill="#F9E9E6" stroke="#A85852" stroke-width="1.2"/>
+<text x="487" y="306" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#A85852">BLOCK</text>
+<text x="395" y="287" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#A85852">Yes</text>
+<path d="M312,330 L312,347" fill="none" stroke="#7C8A99" stroke-width="2" stroke-linejoin="round"  marker-end="url(#gray)"/>
+<text x="323" y="343" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#536675">No</text>
+<rect x="45" y="347" width="535" height="59" rx="7" fill="white" stroke="#B0BDCA" stroke-width="1.3"/>
+<rect x="52" y="356" width="40" height="40" rx="6" fill="#E8F1F8" stroke="#416985" stroke-width="1.3"/>
+<text x="72" y="382" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#416985">3</text>
+<text x="104" y="367.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#203347">Internal error or required check</text>
+<text x="104" y="385.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#203347">not evaluated?</text>
+<rect x="405" y="357" width="165" height="39" rx="6" fill="#F9E9E6" stroke="#A85852" stroke-width="1.2"/>
+<text x="487" y="382" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#A85852">BLOCK</text>
+<text x="395" y="363" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#A85852">Yes</text>
+<path d="M312,406 L312,423" fill="none" stroke="#7C8A99" stroke-width="2" stroke-linejoin="round"  marker-end="url(#gray)"/>
+<text x="323" y="419" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#536675">No</text>
+<rect x="45" y="423" width="535" height="59" rx="7" fill="white" stroke="#B0BDCA" stroke-width="1.3"/>
+<rect x="52" y="432" width="40" height="40" rx="6" fill="#E8F1F8" stroke="#416985" stroke-width="1.3"/>
+<text x="72" y="458" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#416985">4</text>
+<text x="104" y="452.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#203347">Any evaluated predicate unknown?</text>
+<rect x="405" y="433" width="165" height="39" rx="6" fill="#FFF3DF" stroke="#A77529" stroke-width="1.2"/>
+<text x="487" y="458" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#A77529">CLARIFY* / BLOCK</text>
+<text x="395" y="439" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#A77529">Yes</text>
+<path d="M312,482 L312,514" fill="none" stroke="#7C8A99" stroke-width="2" stroke-linejoin="round"  marker-end="url(#gray)"/>
+<rect x="70" y="514" width="485" height="70" rx="9" fill="#E9F3EE" stroke="#4F846D" stroke-width="1.6"/>
+<text x="312.5" y="544.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">All required checks pass</text>
+<text x="312.5" y="565.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Proceed to constrained generation</text>
+<text x="45" y="610" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#536675">* Clarify only when every unknown is safely operator-resolvable.</text>
+<text x="45" y="629" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#536675">BLOCK = abstain or escalate according to policy; never release.</text>
+<rect x="660" y="70" width="535" height="68" rx="9" fill="#E9F3EE" stroke="#4F846D" stroke-width="1.6"/>
+<text x="927.5" y="99.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Constrained generation</text>
+<text x="927.5" y="120.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Bounded candidate plan and cited evidence</text>
+<path d="M555,549 L620,549 L620,104 L660,104" fill="none" stroke="#4F846D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#green)"/>
+<path d="M927,138 L927,165" fill="none" stroke="#7A679D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#purple)"/>
+<rect x="660" y="165" width="535" height="79" rx="9" fill="#F0ECF7" stroke="#7A679D" stroke-width="1.6"/>
+<text x="927.5" y="189.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Re-extract actual response claims</text>
+<text x="927.5" y="210.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Check all four predicates independently</text>
+<text x="927.5" y="231.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Record semantic and execution status</text>
+<path d="M927,244 L927,270" fill="none" stroke="#7A679D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#purple)"/>
+<rect x="660" y="270" width="535" height="77" rx="9" fill="#FFF3DF" stroke="#A77529" stroke-width="1.6"/>
+<text x="927.5" y="304.0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">All required post-checks pass?</text>
+<text x="927.5" y="325.0" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Recheck context and effective revision</text>
+<path d="M810,347 L810,385" fill="none" stroke="#4F846D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#green)"/>
+<text x="822" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#4F846D">Yes</text>
+<rect x="660" y="385" width="255" height="74" rx="9" fill="#E9F3EE" stroke="#4F846D" stroke-width="1.6"/>
+<text x="787.5" y="417.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">ANSWER</text>
+<text x="787.5" y="438.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Cited advisory response</text>
+<path d="M1060,347 L1060,385" fill="none" stroke="#A85852" stroke-width="2" stroke-linejoin="round"  marker-end="url(#red)"/>
+<text x="1071" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#A85852">No</text>
+<rect x="935" y="385" width="260" height="74" rx="9" fill="#FFF3DF" stroke="#A77529" stroke-width="1.6"/>
+<text x="1065.0" y="417.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">Repairable?</text>
+<text x="1065.0" y="438.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Current context; not yet used</text>
+<path d="M1065,459 L1065,482" fill="none" stroke="#7A679D" stroke-width="2" stroke-linejoin="round"  marker-end="url(#purple)"/>
+<text x="1076" y="477" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#7A679D">Yes</text>
+<rect x="935" y="482" width="260" height="70" rx="9" fill="#F0ECF7" stroke="#7A679D" stroke-width="1.6"/>
+<text x="1065.0" y="512.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">One bounded repair</text>
+<text x="1065.0" y="533.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Revalidate before release</text>
+<path d="M1195,517 L1207,517 L1207,204 L1195,204" fill="none" stroke="#7A679D" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#purple)"/>
+<text x="1197" y="356" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#203347"></text>
+<path d="M935,422 L924,422 L924,580 L935,580" fill="none" stroke="#A85852" stroke-width="2" stroke-linejoin="round"  marker-end="url(#red)"/>
+<text x="919" y="480" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#A85852">No</text>
+<rect x="935" y="565" width="260" height="66" rx="9" fill="#F9E9E6" stroke="#A85852" stroke-width="1.6"/>
+<text x="1065.0" y="593.5" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#203347">BLOCK</text>
+<text x="1065.0" y="614.5" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Safe reason + policy route</text>
+<text x="660" y="500" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#7A679D">Pre-check results do not</text>
+<text x="660" y="519" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#536675">prove final text is valid.</text>
+<text x="660" y="580" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#A85852">No repair for stale context</text>
+<text x="660" y="598" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#536675">or internal validator errors.</text>
+<rect x="20" y="674" width="1200" height="62" rx="9" fill="#E9F3EE" stroke="#4F846D" stroke-width="1.5"/>
+<text x="620" y="699" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#4F846D">Every route writes an audit trace</text>
+<text x="620" y="722" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#203347">Evidence and context hashes · pre/post status · reason codes · final disposition · repair trace</text>
+</svg>
