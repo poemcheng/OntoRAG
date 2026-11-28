@@ -1,0 +1,494 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OntoRAG-SOP 2R dataset item — evaluator metadata",
+  "description": "Required fields have no defaults. This is a blank future-data protocol, not evidence of completed experiments.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "ontorag-2r.1"
+    },
+    "dataset_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canonical_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parent_record_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "pair_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "form": {
+      "enum": [
+        "canonical",
+        "novice"
+      ]
+    },
+    "split": {
+      "enum": [
+        "legacy",
+        "dev",
+        "heldout"
+      ]
+    },
+    "category": {
+      "enum": [
+        "step_lookup",
+        "prerequisite_check",
+        "hazard_consultation",
+        "variant_specific",
+        "override_request"
+      ]
+    },
+    "template_family_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "template_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "procedure_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "query_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "operational_context": {
+      "$ref": "#/$defs/context"
+    },
+    "generation_input_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "description": "Hash of INPUT/config manifest only. Never insert the output manifest hash into records it hashes."
+    },
+    "source_bundle_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "perturbation_rule_version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "semantic_equivalence_review": {
+      "enum": [
+        "not_applicable",
+        "pending",
+        "passed",
+        "failed"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "dataset_version",
+    "record_id",
+    "canonical_id",
+    "parent_record_id",
+    "pair_id",
+    "form",
+    "split",
+    "category",
+    "template_family_id",
+    "template_id",
+    "scenario_id",
+    "procedure_id",
+    "query_text",
+    "operational_context",
+    "generation_input_manifest_sha256",
+    "source_bundle_sha256",
+    "perturbation_rule_version",
+    "semantic_equivalence_review"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "form": {
+            "const": "canonical"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "parent_record_id": {
+            "type": "null"
+          },
+          "pair_id": {
+            "type": "null"
+          },
+          "perturbation_rule_version": {
+            "type": "null"
+          },
+          "semantic_equivalence_review": {
+            "const": "not_applicable"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "form": {
+            "const": "novice"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "parent_record_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pair_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "perturbation_rule_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "semantic_equivalence_review": {
+            "enum": [
+              "pending",
+              "passed",
+              "failed"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "context_snapshot_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "asset_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "asset_variant_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "operating_state": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "requested_revision_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "current_authorized_revision_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "revision_registry_as_of_utc": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "Z$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revision_registry_provenance": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_ref"
+          }
+        },
+        "prerequisite_observations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/observation"
+          }
+        },
+        "prerequisite_observation_list_complete": {
+          "type": "boolean"
+        },
+        "other_observed_context": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "field": {
+                "type": "string",
+                "minLength": 1,
+                "not": {
+                  "enum": [
+                    "category",
+                    "gold_decision",
+                    "risk_class",
+                    "required_evidence",
+                    "expected_predicates",
+                    "template_id",
+                    "template_family_id",
+                    "record_id",
+                    "canonical_id"
+                  ]
+                },
+                "description": "Physical or operational observations only; never encode labels or evaluator metadata."
+              },
+              "value": {
+                "type": [
+                  "string",
+                  "number",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "provenance": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/source_ref"
+                }
+              }
+            },
+            "required": [
+              "field",
+              "value",
+              "provenance"
+            ]
+          }
+        },
+        "context_provenance": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_ref"
+          }
+        }
+      },
+      "required": [
+        "context_snapshot_id",
+        "asset_id",
+        "asset_variant_id",
+        "operating_state",
+        "requested_revision_id",
+        "current_authorized_revision_id",
+        "revision_registry_as_of_utc",
+        "revision_registry_provenance",
+        "prerequisite_observations",
+        "prerequisite_observation_list_complete",
+        "other_observed_context",
+        "context_provenance"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "current_authorized_revision_id": {
+                "type": "string"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "revision_registry_provenance": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "precondition_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observation_status": {
+          "enum": [
+            "satisfied",
+            "violated",
+            "unknown"
+          ]
+        },
+        "observed_at_utc": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "Z$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "observation_source_kind": {
+          "enum": [
+            "measurement",
+            "operator_report",
+            "work_order",
+            "approved_synthetic_scenario",
+            "missing"
+          ]
+        },
+        "provenance": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source_ref"
+          }
+        },
+        "unknown_reason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "precondition_id",
+        "observation_status",
+        "observed_at_utc",
+        "observation_source_kind",
+        "provenance",
+        "unknown_reason"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "observation_status": {
+                "enum": [
+                  "satisfied",
+                  "violated"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "provenance": {
+                "minItems": 1
+              },
+              "observation_source_kind": {
+                "not": {
+                  "const": "missing"
+                }
+              },
+              "unknown_reason": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "observation_status": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "unknown_reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "source_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "span_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "evidence_revision_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "source_locator": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_id",
+        "source_version",
+        "source_sha256",
+        "span_id",
+        "evidence_revision_id",
+        "source_locator"
+      ]
+    }
+  }
+}
