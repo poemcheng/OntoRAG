@@ -1,0 +1,16 @@
+results/E1_confusion.csv: OK
+results/E1_paired_statistics.csv: OK
+results/E1_per_class.csv: OK
+results/E1_predictions.csv: OK
+results/E1_summary.csv: OK
+results/E2_canonical_summary.csv: OK
+results/E2_novice_pairs.csv: OK
+results/E2_retrieval_outputs.csv: OK
+results/E2_retrieval_summary.csv: OK
+results/E3_gate_outputs.csv: OK
+results/E3_gate_summary.csv: OK
+results/E3_predicate_checks.csv: OK
+results/E3_predicate_metrics.csv: OK
+results/E3_predicate_summary.csv: OK
+results/E4_router_truth_table.csv: OK
+results/E4_router_summary.json: OK

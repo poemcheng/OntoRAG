@@ -1,0 +1,33 @@
+{
+  "status": "EXECUTED_EXPLORATORY_NOT_LLM_VALIDATION",
+  "seed": 20261127,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "input_sha256": {
+    "cases.json": "ce8c641877a9005db3f2de75020d41e0d0f6cb57a34a68cc937ce7aeedc26a18",
+    "dev_main.jsonl": "f79ae78658de1a8e046901a7704dbc99656dc3cc16e464b24616a4807863d4b2",
+    "evidence_spans.json": "afbc425a378775f577d2b8f1aa5fecd78f89ffdeeb0335ffd92e6bd42872130f",
+    "heldout_main.jsonl": "39b5a2902ed1950cb00011b22a802c961cb14f70aefc66ecdd319f5bef0df580",
+    "manifest.json": "0fb15fb9e36b49e8a0ed90da5bd25348c5a7cb463991e1b23bfd8f9562ea2535",
+    "model_inputs.draft.jsonl": "4e26aaaf0a77b3f361567161c2f359cc8034371fadbff781cd295ab4cbdcebf8",
+    "novice_pairs.jsonl": "f0954ced066e13147d7b40859fbc76cfea1a8211e7ed3a19f791b215cd780a76",
+    "novice_variants.jsonl": "758c5ea5568459eefeda8c12b88bb91688cce1c44ef12bfc75425ee4e073b8b3",
+    "questions.review.jsonl": "0c37d6be9dee208a42cf4c66d416db8100cb2acfc4408c30d78c6dd02ae04aef",
+    "rules.json": "0865e409fa9dba82b1fccab2084aaff29b71796bd172eda6615af828d5a28ca5",
+    "sources.json": "129e1b55319413d4304a0970084e8e443b43329dac0a4f0131d8d9772413aa13"
+  },
+  "script_sha256": "2935fb097ef204d3fd695934b9a093f2d94e77720d45c012e8d283e8e49d312a",
+  "E1": "150 draft labels, no adjudicated gold; six topic LOGO and stratified 5-fold, exploratory",
+  "E2": "13 curated paraphrases, 15 canonical and 5 novice; draft required spans, not real manual corpus",
+  "E3": "13 rule drafts x12 synthetic faults; 624 gate evaluations and 1248 isolated predicate checks; constructed oracle, no natural language generation",
+  "not_run": [
+    "Full LLM/GraphRAG baselines",
+    "expert adjudication",
+    "true 100-item holdout",
+    "real plant safety evaluation"
+  ]
+}
