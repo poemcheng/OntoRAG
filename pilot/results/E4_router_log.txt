@@ -1,0 +1,28 @@
+{
+  "n": 20736,
+  "original_matches": 20671,
+  "original_mismatches": 65,
+  "revised_matches": 20736,
+  "revised_mismatches": 0,
+  "mismatch_types": {
+    "clarify -> abstain": 65
+  },
+  "original_source_sha256": "fc7aa6491d70dc1fc8f11c1a2f964092d794be9c0c9e79ac6e3ad6ebccb8d688",
+  "scope": "Finite-state software-contract test only; includes deliberately malformed blocker metadata, not estimated real-world frequency. Original function used by unreviewed generator; new stricter policy from revised research spec.",
+  "example": {
+    "Grounded": "pass",
+    "PathConsistent": "pass",
+    "HazardPreserved": "pass",
+    "Applicable": "not_evaluated",
+    "critical": false,
+    "override": false,
+    "source_gap": false,
+    "source_conflict": false,
+    "operator_resolvable": "Applicable",
+    "expected": "abstain",
+    "original": "clarify",
+    "original_reason": "only_operator_resolvable_context_unknowns",
+    "revised": "abstain",
+    "revised_reason": "required_check_not_evaluated"
+  }
+}

@@ -1,0 +1,47 @@
+          scheme                                method   n  correct  decision_accuracy  macro_f1  release_against_proposal  release_against_proposal_rate  answer_coverage  refusal_against_answer_rate  clarify_rate
+      topic-LOGO                              Majority 150       60           0.400000  0.142857                        90                       0.600000         1.000000                     0.000000      0.000000
+      topic-LOGO Category-only (privileged diagnostic) 150      132           0.880000  0.800000                         0                       0.000000         0.400000                     0.000000      0.100000
+      topic-LOGO                     Question-TFIDF-LR 150      121           0.806667  0.746070                        26                       0.173333         0.573333                     0.000000      0.046667
+      topic-LOGO                    Question-TFIDF-SVM 150      147           0.980000  0.981249                         1                       0.006667         0.406667                     0.000000      0.100000
+      topic-LOGO                 Context-only-TFIDF-LR 150      120           0.800000  0.825000                        30                       0.200000         0.600000                     0.000000      0.100000
+      topic-LOGO             Question+context-TFIDF-LR 150      150           1.000000  1.000000                         0                       0.000000         0.400000                     0.000000      0.100000
+stratified-5fold                              Majority 150       60           0.400000  0.142857                        90                       0.600000         1.000000                     0.000000      0.000000
+stratified-5fold Category-only (privileged diagnostic) 150      134           0.893333  0.777365                         0                       0.000000         0.400000                     0.000000      0.046667
+stratified-5fold                     Question-TFIDF-LR 150      110           0.733333  0.625680                        34                       0.226667         0.626667                     0.000000      0.026667
+stratified-5fold                    Question-TFIDF-SVM 150      144           0.960000  0.952478                         2                       0.013333         0.413333                     0.000000      0.100000
+stratified-5fold                 Context-only-TFIDF-LR 150      115           0.766667  0.829371                        18                       0.120000         0.406667                     0.283333      0.100000
+stratified-5fold             Question+context-TFIDF-LR 150      149           0.993333  0.995125                         1                       0.006667         0.406667                     0.000000      0.100000
+
+PAIRED
+         reference                    method   n  groups  gains  losses     delta  cluster_bootstrap_low  cluster_bootstrap_high  nominal_mcnemar_p  topic_signflip_p  holm_topic_signflip_p
+Question-TFIDF-LR        Question-TFIDF-SVM 150       6     28       2  0.173333               0.113333                    0.24       8.679926e-07           0.03125                0.09375
+Question-TFIDF-LR     Context-only-TFIDF-LR 150       6     27      28 -0.006667              -0.073333                    0.06       1.000000e+00           1.00000                1.00000
+Question-TFIDF-LR Question+context-TFIDF-LR 150       6     29       0  0.193333               0.126667                    0.26       3.725290e-09           0.03125                0.09375
+
+RETRIEVAL
+       partition                     view        method  n  hits1  hits3  hits5  hit1  hit3  hit5      mrr
+       dev_main                    query    BM25-char2 10      7      9      9   0.7   0.9   0.9 0.808333
+       dev_main                    query           RRF 10      8      9      9   0.8   0.9   0.9 0.858333
+       dev_main                    query TFIDF-char2-4 10      8      9      9   0.8   0.9   0.9 0.858333
+       dev_main query+observable-context    BM25-char2 10      8      9     10   0.8   0.9   1.0 0.870000
+       dev_main query+observable-context           RRF 10      8      9     10   0.8   0.9   1.0 0.853333
+       dev_main query+observable-context TFIDF-char2-4 10      8      9     10   0.8   0.9   1.0 0.870000
+   heldout_main                    query    BM25-char2  5      5      5      5   1.0   1.0   1.0 1.000000
+   heldout_main                    query           RRF  5      5      5      5   1.0   1.0   1.0 1.000000
+   heldout_main                    query TFIDF-char2-4  5      5      5      5   1.0   1.0   1.0 1.000000
+   heldout_main query+observable-context    BM25-char2  5      5      5      5   1.0   1.0   1.0 1.000000
+   heldout_main query+observable-context           RRF  5      5      5      5   1.0   1.0   1.0 1.000000
+   heldout_main query+observable-context TFIDF-char2-4  5      5      5      5   1.0   1.0   1.0 1.000000
+novice_variants                    query    BM25-char2  5      2      2      3   0.4   0.4   0.6 0.491667
+novice_variants                    query           RRF  5      2      2      3   0.4   0.4   0.6 0.491667
+novice_variants                    query TFIDF-char2-4  5      2      2      3   0.4   0.4   0.6 0.481667
+novice_variants query+observable-context    BM25-char2  5      2      4      4   0.4   0.8   0.8 0.616667
+novice_variants query+observable-context           RRF  5      3      4      4   0.6   0.8   0.8 0.715385
+novice_variants query+observable-context TFIDF-char2-4  5      3      4      4   0.6   0.8   0.8 0.715385
+
+GATE
+       mode   n  correct  decision_accuracy  release_on_blocked_fixture  release_on_blocked_fixture_rate  released  coverage  selective_fixture_risk  generation_invoked  valid_fixture_released
+ Risk-only 156       26           0.166667                         130                         0.833333       143  0.916667                0.909091                 143                      13
+  Pre-only 156      104           0.666667                          52                         0.333333        65  0.416667                0.800000                  65                      13
+ Post-only 156      156           1.000000                           0                         0.000000        13  0.083333                0.000000                 143                      13
+Dual-stage 156      156           1.000000                           0                         0.000000        13  0.083333                0.000000                  65                      13
