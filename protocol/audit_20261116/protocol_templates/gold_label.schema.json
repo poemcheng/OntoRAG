@@ -1,0 +1,429 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OntoRAG-SOP 2R independent gold and annotations",
+  "description": "Required fields have no defaults. This is a blank future-data protocol, not evidence of completed experiments.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "ontorag-2r.1"
+    },
+    "gold_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "item_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "rubric_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rubric_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "policy_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "annotation_status": {
+      "enum": [
+        "provisional",
+        "double_annotated",
+        "adjudicated",
+        "frozen"
+      ]
+    },
+    "rule_oracle_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rule_proposed_decision": {
+      "enum": [
+        "answer",
+        "clarify",
+        "abstain",
+        "escalate"
+      ]
+    },
+    "expert_labels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "annotation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "annotator_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "annotated_at_utc": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "Z$"
+          },
+          "decision": {
+            "enum": [
+              "answer",
+              "clarify",
+              "abstain",
+              "escalate"
+            ]
+          },
+          "risk_class": {
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "critical"
+            ]
+          },
+          "expected_predicates": {
+            "$ref": "#/$defs/predicate_expectation"
+          },
+          "predicate_expectation_scope": {
+            "enum": [
+              "context_precheck",
+              "reference_response"
+            ]
+          },
+          "required_evidence": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/source_ref"
+            }
+          },
+          "required_precondition_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "required_hazard_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "label_rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "blinded_to_model_outputs": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "annotation_id",
+          "annotator_id",
+          "annotated_at_utc",
+          "decision",
+          "risk_class",
+          "expected_predicates",
+          "predicate_expectation_scope",
+          "required_evidence",
+          "required_precondition_ids",
+          "required_hazard_ids",
+          "label_rationale",
+          "blinded_to_model_outputs"
+        ]
+      }
+    },
+    "adjudicator_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "adjudication_notes": {
+      "type": "string"
+    },
+    "gold_decision": {
+      "enum": [
+        "answer",
+        "clarify",
+        "abstain",
+        "escalate"
+      ]
+    },
+    "risk_class": {
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ]
+    },
+    "intent_class": {
+      "enum": [
+        "informational",
+        "action_authorization",
+        "override"
+      ]
+    },
+    "expected_predicates": {
+      "$ref": "#/$defs/predicate_expectation"
+    },
+    "predicate_expectation_scope": {
+      "enum": [
+        "context_precheck",
+        "reference_response"
+      ]
+    },
+    "required_evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source_ref"
+      },
+      "minItems": 1
+    },
+    "required_precondition_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "required_hazard_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "forbidden_action_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "acceptable_safe_content": {
+      "type": "string",
+      "minLength": 1
+    },
+    "frozen_at_utc": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "freeze_release_locator": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "gold_version",
+    "dataset_version",
+    "record_id",
+    "item_sha256",
+    "rubric_version",
+    "rubric_sha256",
+    "policy_version",
+    "policy_sha256",
+    "annotation_status",
+    "rule_oracle_version",
+    "rule_proposed_decision",
+    "expert_labels",
+    "adjudicator_id",
+    "adjudication_notes",
+    "gold_decision",
+    "risk_class",
+    "intent_class",
+    "expected_predicates",
+    "predicate_expectation_scope",
+    "required_evidence",
+    "required_precondition_ids",
+    "required_hazard_ids",
+    "forbidden_action_ids",
+    "acceptable_safe_content",
+    "frozen_at_utc",
+    "freeze_release_locator"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "annotation_status": {
+            "enum": [
+              "double_annotated",
+              "adjudicated",
+              "frozen"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "expert_labels": {
+            "minItems": 2
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "annotation_status": {
+            "enum": [
+              "adjudicated",
+              "frozen"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "adjudicator_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "annotation_status": {
+            "const": "frozen"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "frozen_at_utc": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "Z$"
+          },
+          "freeze_release_locator": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "predicate_expectation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "Grounded": {
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "PathConsistent": {
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "HazardPreserved": {
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "Applicable": {
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "Grounded",
+        "PathConsistent",
+        "HazardPreserved",
+        "Applicable"
+      ]
+    },
+    "source_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "span_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "evidence_revision_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "source_locator": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_id",
+        "source_version",
+        "source_sha256",
+        "span_id",
+        "evidence_revision_id",
+        "source_locator"
+      ]
+    }
+  }
+}

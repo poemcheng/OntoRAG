@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OntoRAG-SOP 2R novice pairing map",
+  "description": "Required fields have no defaults. This is a blank future-data protocol, not evidence of completed experiments.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "ontorag-2r.1"
+    },
+    "dataset_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pair_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canonical_record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "novice_record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canonical_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "split": {
+      "enum": [
+        "legacy",
+        "dev",
+        "heldout"
+      ]
+    },
+    "template_family_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "equivalence_review_status": {
+      "enum": [
+        "pending",
+        "passed",
+        "failed"
+      ]
+    },
+    "equivalence_reviewer_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "equivalence_review_note": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "dataset_version",
+    "pair_id",
+    "canonical_record_id",
+    "novice_record_id",
+    "canonical_id",
+    "split",
+    "template_family_id",
+    "scenario_id",
+    "equivalence_review_status",
+    "equivalence_reviewer_id",
+    "equivalence_review_note"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "equivalence_review_status": {
+            "const": "passed"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "equivalence_reviewer_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {}
+}

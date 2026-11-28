@@ -1,0 +1,1 @@
+schema_version,dataset_version,record_id,canonical_id,parent_record_id,pair_id,form,split,category,template_family_id,template_id,scenario_id,procedure_id,query_text,operational_context_json,generation_input_manifest_sha256,source_bundle_sha256,perturbation_rule_version,semantic_equivalence_review
