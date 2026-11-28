@@ -1,22 +1,42 @@
-# OntoRAG-SOP | 可稽核工業 SOP 問答研究
+# OntoRAG-SOP research release | 可稽核工業 SOP 問答研究
 
-Predicate-gated ontology-aware retrieval-augmented generation for auditable industrial SOP question answering.
+## Evidence boundary
 
-## Status / 研究狀態
+The 2026-11-27 E1–E4 package contains actually executed offline exploratory experiments and finite-state software-contract checks. It is not a completed LLM/GraphRAG benchmark, independent expert gold annotation, or operational safety certification. The 150-item draft is not established to be identical to the historical benchmark. Do not reuse legacy 0.86/0.04 as reproduced results. Do not use this research prototype for equipment actuation or operational authorization.
 
-The executed 2026-11-27 pilot (E1–E4) investigates dataset shortcuts, lexical evidence retrieval, staged predicate gates and a finite-state router contract. These are **exploratory and software-verification results**, not an end-to-end LLM/GraphRAG benchmark, expert-adjudicated gold labels, or operational safety certification. Do not equate the new 150-question draft with the historical benchmark or reuse historical 0.86/0.04 as newly verified performance.
+## Folder map
 
-| Experiment | Result | Evidence boundary |
+- `pilot/`: complete original E1–E4 experiment archive, inputs, raw outputs, scripts, figures, manifests and analysis.
+- `benchmark/generation_demo_20261116/`: original scoped Algorithm 2R demo, test suite, fixtures, outputs and diagrams. Draft only; no LLM or expert gold.
+- `benchmark/questions_150_20261118/`: 150 original draft question records and model inputs; source links in two documentation files redacted in public derivatives.
+- `figures/`: revised paper architecture and gate illustrations, PNG/SVG/PDF and source.
+- `methods/`: earlier methods-design source, figures and public derivative text; not newly run model experiments.
+- `protocol/`: algorithm audit, fixture outputs and schema templates; historical raw manuscript evidence and source-dependent private audit scripts excluded.
+- `references/`: source metadata and literature synthesis; no manufacturer manual PDFs.
+
+## Run the pilot
+
+```bash
+cd pilot
+python -m pip install -r requirements.txt
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python run_pilot.py
+python audit_router.py
+python make_figures.py
+```
+
+Python 3.13.5 was used in the new pilot. Read `pilot/README.md` for precise experimental settings and caveats. The original generator has its separate runtime requirements in `benchmark/generation_demo_20261116/code/README.md`.
+
+## Key outcomes
+
+| Experiment | Result | Scope |
 |---|---|---|
-| E1 | Question-only SVM 147/150 (98%); question+context LR 150/150 | Agreement with proposed decisions; benchmark shortcut, not QA accuracy |
-| E2 | BM25 12/15 Hit@1; TF-IDF/RRF 13/15; 14/15 Hit@3 | 13 draft paraphrases; 15 canonical queries and 5 variants |
-| E3 | Post-only and dual-stage each 156/156 correct routes; 143→65 simulated generation branches | Constructed structured fault injections, not actual generation latency |
-| E4 | 65 router-policy mismatches corrected in 20,736 enumerated states | Exhaustive finite-state contract within tested space, not field probability |
+| E1 | SVM 147/150 proposed decisions (98%) | Dataset shortcut, not full QA accuracy |
+| E2 | BM25 12/15 Hit@1; TF-IDF/RRF 13/15; Hit@3 14/15 | Lexical retrieval smoke test |
+| E3 | Dual and post-only 156/156; 143 to 65 simulated branches | Fault-injection routing, no measured inference latency |
+| E4 | 65 to 0 contract mismatches out of 20,736 | Finite-state software test |
 
-See [pilot analysis and reproduction instructions](pilot/README.md), [results draft](pilot/manuscript_results_draft.md), [summary tables](pilot/results/), and [architecture figures](figures/).
+E5–E8 independent gold, held-out and matched LLM QA, semantic predicate validation and external field testing remain pending.
 
-## Reproduction scope
+## Public-release restrictions
 
-The public repository is being populated with available text artifacts, source and selected results. The complete original pilot archive (OntoRAG_Pilot_20261127.zip) contains all input snapshots, scripts, item-level results and figures. It is not yet fully transferred to GitHub; use the locally provided archive for exact reproduction, preserving the original checksums. See [TRANSFER_STATUS.md](TRANSFER_STATUS.md).
-
-This public repository deliberately excludes editorial correspondence and unpublished reviewer-response documents. No equipment actuation or operational authorization is provided. No third-party manual PDFs are distributed. E5–E8 (independent expert gold, real held-out QA, matched end-to-end LLM baselines and external evaluation) remain pending.
+No original editorial emails, reviewer-response documents, personal contact details, private manuscript files or restricted third-party PDFs are included. Public derivatives have private source URLs removed; original manifests containing hashes of the withheld or renamed files document source provenance only, not a verification claim for modified public derivatives. See `PUBLIC_RELEASE_MANIFEST.json`.
