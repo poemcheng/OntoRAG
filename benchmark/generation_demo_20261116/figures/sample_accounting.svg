@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="166.688mm" viewBox="0 0 1600 1270">
+<title>圖2｜150／30／100的樣本帳本</title><desc>main150包含30個配對母題與120其餘母題，新增30novice成30pairs，heldout100另存。合計280query records及250canonical records，不等於250獨立情境。目標設計，未實際建成。</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#245c8b"/></marker>
+<marker id="arrowgray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#53616f"/></marker>
+</defs>
+<rect width="1600" height="1270" fill="white"/>
+<g font-family="Noto Sans CJK TC, sans-serif">
+<rect x="50" y="43" width="1120" height="63" rx="0" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="50" y="90" font-size="43" font-weight="700" fill="#17212b" text-anchor="start">圖2｜150／30／100的樣本帳本</text>
+<rect x="1200" y="47" width="350" height="53" rx="7" fill="#fff5e9" stroke="#d8ab7c" stroke-width="1.8"/>
+<text x="1375" y="83" font-size="26" font-weight="400" fill="#a95b1d" text-anchor="middle">設計／示範，非驗證結果</text>
+<text x="50" y="141" font-size="27" font-weight="400" fill="#53616f" text-anchor="start">先區分query record、canonical、pair與情境群組；所有數量均為待建目標。</text>
+<rect x="60" y="190" width="900" height="330" rx="9" fill="#edf4fa" stroke="#b8cee1" stroke-width="1.8"/>
+<text x="90" y="242" font-size="34" font-weight="700" fill="#245c8b" text-anchor="start">DEV主集｜150 canonical／150筆</text>
+<text x="90" y="270" font-size="23" font-weight="400" fill="#53616f" text-anchor="start">5類各30題</text>
+<rect x="90" y="280" width="330" height="170" rx="9" fill="#ffffff" stroke="#b8cee1" stroke-width="1.8"/>
+<text x="255" y="368" font-size="75" font-weight="700" fill="#17212b" text-anchor="middle">120</text>
+<text x="255" y="420" font-size="28" font-weight="400" fill="#17212b" text-anchor="middle">其餘母題</text>
+<rect x="470" y="280" width="450" height="170" rx="9" fill="#ffffff" stroke="#245c8b" stroke-width="2.3"/>
+<text x="695" y="368" font-size="75" font-weight="700" fill="#245c8b" text-anchor="middle">30</text>
+<text x="695" y="420" font-size="28" font-weight="400" fill="#17212b" text-anchor="middle">配對母題｜每類6筆</text>
+<text x="90" y="494" font-size="27" font-weight="400" fill="#17212b" text-anchor="start">30母題已包含於main150，不另加一次。</text>
+<rect x="1030" y="190" width="510" height="330" rx="9" fill="#f3f6f9" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="1285" y="243" font-size="34" font-weight="700" fill="#17212b" text-anchor="middle">HELDOUT主集</text>
+<text x="1285" y="342" font-size="82" font-weight="700" fill="#17212b" text-anchor="middle">100</text>
+<text x="1285" y="394" font-size="27" font-weight="400" fill="#17212b" text-anchor="middle">100 canonical／100筆</text>
+<text x="1285" y="436" font-size="27" font-weight="400" fill="#17212b" text-anchor="middle">相依群組與DEV互斥</text>
+<text x="1285" y="478" font-size="27" font-weight="400" fill="#17212b" text-anchor="middle">5類各20題；凍結後評估</text>
+<polyline points="695,520 695,600" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="719" y="568" font-size="25" font-weight="400" fill="#245c8b" text-anchor="start">語義保持擾動</text>
+<rect x="470" y="607" width="450" height="185" rx="9" fill="#edf4fa" stroke="#245c8b" stroke-width="2.3"/>
+<text x="695" y="660" font-size="35" font-weight="700" fill="#245c8b" text-anchor="middle">新增30新手版</text>
+<text x="695" y="713" font-size="28" font-weight="400" fill="#17212b" text-anchor="middle">30筆query records</text>
+<text x="695" y="755" font-size="28" font-weight="400" fill="#17212b" text-anchor="middle">canonical_id沿用母題</text>
+<polyline points="695,792 695,844" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="60" y="850" width="900" height="181" rx="9" fill="#ffffff" stroke="#245c8b" stroke-width="2.3"/>
+<text x="510" y="908" font-size="39" font-weight="700" fill="#17212b" text-anchor="middle">30 pairs＝30母題＋30新手版</text>
+<text x="510" y="961" font-size="27" font-weight="400" fill="#17212b" text-anchor="middle">配對壓力測試有60次呈現；其中30母題已在150內。</text>
+<text x="510" y="1000" font-size="27" font-weight="400" fill="#17212b" text-anchor="middle">pairmap是30個關聯紀錄，不是新增30筆問句。</text>
+<rect x="1030" y="607" width="510" height="424" rx="9" fill="#ffffff" stroke="#9ba8b4" stroke-width="2.3"/>
+<text x="1285" y="661" font-size="32" font-weight="700" fill="#17212b" text-anchor="middle">全套目標總數</text>
+<text x="1285" y="732" font-size="38" font-weight="700" fill="#245c8b" text-anchor="middle">280 query records</text>
+<text x="1285" y="775" font-size="29" font-weight="400" fill="#17212b" text-anchor="middle">150＋30＋100</text>
+<text x="1285" y="851" font-size="38" font-weight="700" fill="#245c8b" text-anchor="middle">250 canonical</text>
+<text x="1285" y="894" font-size="27" font-weight="400" fill="#17212b" text-anchor="middle">150＋100；新手版不另增</text>
+<text x="1285" y="974" font-size="37" font-weight="700" fill="#17212b" text-anchor="middle">30 pairs</text>
+<rect x="60" y="1081" width="1480" height="134" rx="9" fill="#fff5e9" stroke="#dab18a" stroke-width="1.8"/>
+<text x="800" y="1134" font-size="29" font-weight="700" fill="#a95b1d" text-anchor="middle">280筆不等於280個獨立樣本；250 canonical也不等於250個獨立情境。</text>
+<text x="800" y="1183" font-size="27" font-weight="400" fill="#17212b" text-anchor="middle">真正推論單位按情境族／相依群組另計；群組數須由實際資料確認。</text>
+<text x="800" y="1250" font-size="24" font-weight="400" fill="#53616f" text-anchor="middle">本圖不表示本輪已完成280筆題庫、專家標註、保留集驗證或任何模型實驗。</text>
+</g></svg>

@@ -1,0 +1,81 @@
+{
+  "status": "design_demonstration_not_validation_results",
+  "language": "zh-TW",
+  "figures": [
+    {
+      "name": "evidence_pipeline",
+      "png_dimensions": [
+        3600,
+        3442
+      ],
+      "pdf_pages": 1,
+      "outputs": [
+        {
+          "file": "evidence_pipeline.svg",
+          "bytes": 11371,
+          "sha256": "30bd889bc1f449f489b879eb0bdaeac558718aac028dcdb839a6867d31caa9ff"
+        },
+        {
+          "file": "evidence_pipeline.png",
+          "bytes": 1100874,
+          "sha256": "9cc46ed62dec9029ed897ebb520d0d912b6e4daf3fa901707ec508c4dc72fdea"
+        },
+        {
+          "file": "evidence_pipeline.pdf",
+          "bytes": 233355,
+          "sha256": "db682e782af3eb6af9c95e80cd780396ac18c53b2749c7e8ea922a354a325fef"
+        }
+      ]
+    },
+    {
+      "name": "sample_accounting",
+      "png_dimensions": [
+        3600,
+        2858
+      ],
+      "pdf_pages": 1,
+      "outputs": [
+        {
+          "file": "sample_accounting.svg",
+          "bytes": 6272,
+          "sha256": "452f20d1bdc162f4213f1cdd605cb5ad91fb2a699aeadc7da4baf816cad03cfe"
+        },
+        {
+          "file": "sample_accounting.png",
+          "bytes": 757632,
+          "sha256": "3b2d45576aa47849d7b911c84cc7b8c06e66ebef4e409c85bbab855c0368cb0c"
+        },
+        {
+          "file": "sample_accounting.pdf",
+          "bytes": 131483,
+          "sha256": "84d8ec86b1c4cad8815d6eac6cc56dfd5805da672fa797ba5bd7f6d282d07c1f"
+        }
+      ]
+    },
+    {
+      "name": "worked_case",
+      "png_dimensions": [
+        3600,
+        3442
+      ],
+      "pdf_pages": 1,
+      "outputs": [
+        {
+          "file": "worked_case.svg",
+          "bytes": 10712,
+          "sha256": "54b8588f63cde5fe40b5eb5c20c402a85176702fe1d2d328f1357c85a1cc9d22"
+        },
+        {
+          "file": "worked_case.png",
+          "bytes": 1196316,
+          "sha256": "742cd5db664790564c9ad9376b40eab6ec70a53be4292a53e928ab75b9807117"
+        },
+        {
+          "file": "worked_case.pdf",
+          "bytes": 253335,
+          "sha256": "34a3ee15f5cb8c98a7621d9e054b11e8960f727ec26577022295d1d88856c3ae"
+        }
+      ]
+    }
+  ]
+}

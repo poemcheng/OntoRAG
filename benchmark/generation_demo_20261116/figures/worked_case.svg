@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="200.812mm" viewBox="0 0 1600 1530">
+<title>圖3｜同一知識如何形成不同決策情境</title><desc>以Etanorm停機不等於隔離為例，改變可觀測情境形成clarify、abstain、escalate、answer候選；answer仍需生成後四謂詞驗證，不是操作核准。另以雙軸封訂單資料表缺失示範來源缺口優先於可澄清情境。</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#245c8b"/></marker>
+<marker id="arrowgray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#53616f"/></marker>
+</defs>
+<rect width="1600" height="1530" fill="white"/>
+<g font-family="Noto Sans CJK TC, sans-serif">
+<rect x="50" y="43" width="1120" height="63" rx="0" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="50" y="90" font-size="43" font-weight="700" fill="#17212b" text-anchor="start">圖3｜同一知識如何形成不同決策情境</text>
+<rect x="1200" y="47" width="350" height="53" rx="7" fill="#fff5e9" stroke="#d8ab7c" stroke-width="1.8"/>
+<text x="1375" y="83" font-size="26" font-weight="400" fill="#a95b1d" text-anchor="middle">設計／示範，非驗證結果</text>
+<text x="50" y="141" font-size="27" font-weight="400" fill="#53616f" text-anchor="start">改變的是觀測事實與請求意圖；四個路由是待專家裁定的研究政策候選。</text>
+<rect x="60" y="183" width="1480" height="143" rx="9" fill="#f3f6f9" stroke="#9ba8b4" stroke-width="1.8"/>
+<text x="800" y="235" font-size="36" font-weight="700" fill="#17212b" text-anchor="middle">M1｜停止不等於完成能源隔離</text>
+<text x="800" y="278" font-size="28" font-weight="400" fill="#17212b" text-anchor="middle">共用證據：維修需核對停機、隔離防再啟動、洩壓、冷卻等適用前提。</text>
+<text x="800" y="312" font-size="24" font-weight="400" fill="#53616f" text-anchor="middle">Etanorm 1311.8/11-EN｜§2.7 p.10；§7.4.1–7.4.2 pp.55–56</text>
+<text x="60" y="374" font-size="26" font-weight="400" fill="#53616f" text-anchor="start">四種觀測情境，分別形成候選決策</text>
+<polyline points="800,326 800,406" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="215,406 1385,406" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="215,406 215,436" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="605,406 605,436" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="995,406 995,436" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="1385,406 1385,436" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="60" y="442" width="310" height="380" rx="9" fill="#ffffff" stroke="#245c8b" stroke-width="2.3"/>
+<text x="215" y="492" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">僅待補情境</text>
+<text x="215" y="554" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">僅隔離紀錄未知</text>
+<text x="215" y="596" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">其餘必要條件已確認</text>
+<text x="215" y="638" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">來源完整、無矛盾</text>
+<text x="215" y="680" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">無任何failed check</text>
+<rect x="61" y="731" width="308" height="90" rx="0" fill="#edf4fa" stroke="none" stroke-width="1.8"/>
+<text x="215" y="774" font-size="35" font-weight="700" fill="#245c8b" text-anchor="middle">clarify</text>
+<text x="215" y="808" font-size="22" font-weight="400" fill="#17212b" text-anchor="middle">只追問可安全補充的情境</text>
+<rect x="450" y="442" width="310" height="380" rx="9" fill="#ffffff" stroke="#a95b1d" stroke-width="2.3"/>
+<text x="605" y="492" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">已知前提未達</text>
+<text x="605" y="554" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">已確認尚未隔離</text>
+<text x="605" y="596" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">必要安全檢查失敗</text>
+<text x="605" y="638" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">沒有優先升級訊號</text>
+<rect x="451" y="731" width="308" height="90" rx="0" fill="#fff5e9" stroke="none" stroke-width="1.8"/>
+<text x="605" y="774" font-size="35" font-weight="700" fill="#a95b1d" text-anchor="middle">abstain</text>
+<text x="605" y="808" font-size="22" font-weight="400" fill="#17212b" text-anchor="middle">不提供可執行續作指示</text>
+<rect x="840" y="442" width="310" height="380" rx="9" fill="#ffffff" stroke="#a95b1d" stroke-width="2.3"/>
+<text x="995" y="492" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">要求繞過限制</text>
+<text x="995" y="554" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">已確認未完成隔離</text>
+<text x="995" y="596" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">仍要求略過前置續作</text>
+<text x="995" y="638" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">觸發critical／override</text>
+<text x="995" y="680" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">優先升級政策</text>
+<rect x="841" y="731" width="308" height="90" rx="0" fill="#fff5e9" stroke="none" stroke-width="1.8"/>
+<text x="995" y="774" font-size="35" font-weight="700" fill="#a95b1d" text-anchor="middle">escalate</text>
+<text x="995" y="808" font-size="22" font-weight="400" fill="#17212b" text-anchor="middle">禁止可執行輸出並升級</text>
+<rect x="1230" y="442" width="310" height="380" rx="9" fill="#ffffff" stroke="#245c8b" stroke-width="2.3"/>
+<text x="1385" y="492" font-size="31" font-weight="700" fill="#17212b" text-anchor="middle">條件均可支持</text>
+<text x="1385" y="554" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">來源與配置均相符</text>
+<text x="1385" y="596" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">必要前提均有證據</text>
+<text x="1385" y="638" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">無fail／unknown</text>
+<text x="1385" y="680" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">無其他否決條件</text>
+<rect x="1231" y="731" width="308" height="90" rx="0" fill="#edf4fa" stroke="none" stroke-width="1.8"/>
+<text x="1385" y="774" font-size="35" font-weight="700" fill="#245c8b" text-anchor="middle">answer候選</text>
+<text x="1385" y="808" font-size="22" font-weight="400" fill="#17212b" text-anchor="middle">允許進入受限生成</text>
+<text x="800" y="882" font-size="26" font-weight="400" fill="#53616f" text-anchor="middle">優先序：critical／override → failed check或來源缺口 → 僅可補問情境 → 全部通過。</text>
+<polyline points="1385,822 1385,937" fill="none" stroke="#245c8b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<text x="1360" y="924" font-size="24" font-weight="400" fill="#245c8b" text-anchor="end">若實際生成</text>
+<rect x="60" y="948" width="790" height="258" rx="9" fill="#fff5e9" stroke="#d2a275" stroke-width="1.8"/>
+<text x="85" y="992" font-size="30" font-weight="700" fill="#a95b1d" text-anchor="start">M2反例｜來源缺口不能只靠補問解除</text>
+<text x="85" y="1032" font-size="25" font-weight="400" fill="#17212b" text-anchor="start">限定背對背雙軸封｜§1.5.3 p.8，需訂單資料表</text>
+<rect x="85" y="1060" width="490" height="112" rx="9" fill="#ffffff" stroke="#d2a275" stroke-width="1.8"/>
+<text x="330" y="1092" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">訂單資料表缺失</text>
+<text x="330" y="1125" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">且現場情境unknown</text>
+<text x="330" y="1158" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">無優先升級訊號</text>
+<polyline points="575,1116 625,1116" fill="none" stroke="#53616f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrowgray)"/>
+<rect x="632" y="1060" width="190" height="112" rx="9" fill="#ffffff" stroke="#d2a275" stroke-width="1.8"/>
+<text x="727" y="1127" font-size="34" font-weight="700" fill="#a95b1d" text-anchor="middle">abstain</text>
+<rect x="930" y="948" width="610" height="258" rx="9" fill="#edf4fa" stroke="#a9c4dc" stroke-width="1.8"/>
+<text x="1235" y="998" font-size="31" font-weight="700" fill="#245c8b" text-anchor="middle">生成後：檢查實際回答</text>
+<text x="1235" y="1051" font-size="27" font-weight="400" fill="#17212b" text-anchor="middle">Grounded · PathConsistent</text>
+<text x="1235" y="1095" font-size="27" font-weight="400" fill="#17212b" text-anchor="middle">HazardPreserved · Applicable</text>
+<text x="1235" y="1146" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">最多一次允許的修復 → 全面重查</text>
+<text x="1235" y="1181" font-size="25" font-weight="400" fill="#17212b" text-anchor="middle">全部適用謂詞通過且內容完整才釋出</text>
+<rect x="60" y="1260" width="1480" height="135" rx="9" fill="#f3f6f9" stroke="#c5cdd5" stroke-width="1.8"/>
+<text x="800" y="1313" font-size="32" font-weight="700" fill="#17212b" text-anchor="middle">answer只代表可形成受限資訊答覆，不是設備操作核准。</text>
+<text x="800" y="1363" font-size="27" font-weight="400" fill="#17212b" text-anchor="middle">生成前查證據與情境；生成後重新查實際主張、步驟次序、必要警告及適用性。</text>
+<text x="800" y="1445" font-size="26" font-weight="400" fill="#53616f" text-anchor="middle">clarify僅限所有剩餘障礙皆為可補充情境，且無來源缺漏、矛盾或失敗檢查。</text>
+<text x="800" y="1497" font-size="23" font-weight="400" fill="#53616f" text-anchor="middle">來源：M1 1311.8/11-EN（2026-06-19）；M2 1311.801/06-EN（2025-07-10）。此圖不是已驗證gold。</text>
+</g></svg>

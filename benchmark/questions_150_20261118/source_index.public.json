@@ -1,0 +1,56 @@
+[
+  {
+    "id": "M0A",
+    "title": "OntoRAG-SOP IEEE Access 主稿",
+    "url": "https://example.invalid/private-source-withheld",
+    "modified_time_utc": "2026-11-15T14:21:56.785Z",
+    "location": "V-B Table 7；VI-B Table 14",
+    "role": "分類、配額、評估目的及拒答升級政策"
+  },
+  {
+    "id": "M0B",
+    "title": "OntoRAG-SOP 緒論與基準題庫生成演算法",
+    "url": "https://example.invalid/private-source-withheld",
+    "modified_time_utc": "2026-11-16T01:37:52.951Z",
+    "location": "第二部分五類定義；Algorithm 2 第2、31–39行",
+    "role": "五類各30、新手配對與保留集的區分"
+  },
+  {
+    "id": "M1",
+    "title": "KSB Etanorm Installation Operating Manual",
+    "edition": "1311.8/11-EN",
+    "date": "2026-06-19",
+    "url": "https://live-commerce-proxy-e2e-sales.ksb.com/rest/v2/ksb/users/anonymous/odata/disfile?application=PDF&checksum=6bb7faceb209a2bd95a6fd6cf8385da16dbf52359196f7b20f6914f4bc13e21f&documentNumber=1311.8&documentPart=EN&documentType=YTO&documentVersion=11&extension=PDF&mimetype=application%2Fpdf&obsolete=true",
+    "sha256": "67e264bc5d6237cafd77fa5a3a43e2e64750b379f4a27c0093ad646fddd4581e",
+    "role": "主要技術規範，逐題附印刷頁碼與節次"
+  },
+  {
+    "id": "M2",
+    "title": "KSB Double Mechanical Seals for Etabloc Etanorm Back-to-Back Arrangement",
+    "edition": "1311.801/06-EN",
+    "date": "2025-07-10",
+    "url": "https://live-commerce-proxy-e2e-sales.ksb.com/rest/v2/ksb/users/anonymous/odata/disfile?application=PDF&checksum=64594a7a39d23b72327b3c364bfb0dc74fea72c18c264c28d261d580d046e865&documentNumber=1311.801&documentPart=EN&documentType=YTO&documentVersion=06&extension=PDF&mimetype=application%2Fpdf&obsolete=true",
+    "sha256": "495044dbf3f2e8a8433daab90a9f0dde3fd93ff5ee88fe55cb22159326031532",
+    "role": "只適用相符背對背雙機械軸封與供應系統"
+  },
+  {
+    "id": "M3",
+    "title": "Grundfos NB NBG Installation and operating instructions",
+    "edition": "96483177 0716",
+    "date": "2016",
+    "url": "https://www.grundfos.com/content/dam/local/en-in/page-assets/support/documents/1_NB%20NBG.pdf",
+    "sha256": "e22561798cb42b350b81bd37b2019494ddd2c6b7c172ab378ba472018e85e107",
+    "role": "充液方式、馬達潤滑與保養的配置比較"
+  },
+  {
+    "id": "S1",
+    "title": "OSHA 29 CFR 1910.147 The control of hazardous energy",
+    "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+    "role": "能源控制概念參考，不作臺灣法規適用性判定"
+  },
+  {
+    "id": "FIXTURE",
+    "title": "本題庫明示的研究情境",
+    "role": "資產與文件適用關係、未完成或未知狀態、受控版本及明示保護配置；不是原廠實際修訂史或工廠紀錄"
+  }
+]
